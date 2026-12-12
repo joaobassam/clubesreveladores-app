@@ -87,7 +87,7 @@ Assou-Ekotto,3537,Lens
 Mathieu Debuchy,3585,Lille
 Jean II Makoun,3590,Lille
 Michael Essien,3617,Bastia
-Mario Yepes,3696,Cortuluá
+Mario Yepes,3696,Internacional de Palmira
 Mario Gómez,4345,Stuttgart
 Juanfran,4366,Real Madrid
 Bacary Sagna,4409,Auxerre
@@ -144,7 +144,7 @@ Fábio,5637,União Bandeirante
 Edcarlos,5668,São Paulo
 Diego Lugano,5670,Nacional
 Fábio Santos,5673,São Paulo
-Diego Tardelli,5683,São Paulo
+Diego Tardelli,5683,União Barbarense
 Alecsandro,5691,Vitória
 Felipe Garcia,5693,Santos
 Hulk,5696,Vitória
@@ -325,7 +325,7 @@ Rafael Bracali,29073,Paulista
 Antunes,29102,Freamunde
 Shane Long,29118,Cork City
 Jorge Fucile,29125,Liverpool-URU
-Diego Costa,29137,Penafiel
+Diego Costa,29137,Barcelona Esportivo
 Manuel Neuer,29193,Schalke 04
 Alexis Sánchez,29236,Cobreloa
 Schumacher,29238,Athletico Paranaense
@@ -466,7 +466,7 @@ Lucas,33192,Figueirense
 Michael Bradley,33200,New York Red Bulls
 Reza Ghoochannejhad,33209,Heerenveen
 Paulo Sérgio,33262,Flamengo
-Fabrício,33265,Red Bull Bragantino
+Fabrício,33265,São Paulo
 Éverton Ribeiro,33266,Corinthians
 Jean Beausejour,33353,Universidad Católica
 Nicolas Lombaerts,33354,Gent
@@ -502,6 +502,7 @@ Bruno Mezenga,34620,Flamengo
 Martín Cáceres,34648,Defensor Sporting
 Álvaro González,34657,Defensor Sporting
 Maxi Pereira,34664,Defensor Sporting
+Eric Botteghin,34728,Zwolle
 Nordin Amrabat,34900,Almere City
 Dentinho,34931,Corinthians
 Carlos Eduardo,34933,Grêmio
@@ -582,7 +583,7 @@ Carlos Vela,38684,Arsenal
 Armando Cooper,38710,Árabe Unido
 Gabriel Torres,38717,Chepo
 Luis Ovalle,38724,San Miguelito
-Wesley,38793,Santos
+Wesley,38793,Botafogo-SP
 Álvaro Pereira,38891,Miramar Misiones
 Hugo Campagnaro,39091,Deportivo Morón
 Gökhan Inler,39092,FC Aarau
@@ -725,7 +726,7 @@ Aymen Balbouli,53829,Étoile du Sahel
 Maurício,53843,Palmeiras
 Paulo Victor,53889,Flamengo
 Anderson Salles,53942,Santos
-Tiago Luís,53970,Santos
+Tiago Luís,53970,Comercial
 Léo Vieira,53979,São Paulo
 Fatawu Dauda,54090,Ashanti Gold
 Harrison Afful,54093,Feyenoord Acra
@@ -833,7 +834,7 @@ Maurício,63205,Fluminense
 Maicon Bolt,63206,Fluminense
 Maurício Ramos,63247,Iraty
 Pedro Ken,63250,Coritiba
-Renatinho,63251,Coritiba
+Renatinho,63251,Ituano
 Ruy,63253,Coritiba
 Willian Farias,63254,Coritiba
 Oleg Shatov,63362,FK Ural
@@ -990,6 +991,7 @@ Jordan Henderson,74491,Sunderland
 Anthony Lopes,74587,Lyon
 Joca,74647,Sporting Braga
 Danilo Pereira,74722,Parma
+Sérgio Oliveira,74743,FC Porto
 João Costinha,74753,Sertanense
 Marinho,74785,Fluminense
 Gonçalo Paciência,74894,FC Porto
@@ -1045,7 +1047,7 @@ Daniel Podence,79375,Sporting
 Toby Alderweireld,79437,Ajax
 Adam Smith,79468,Tottenham
 Jaume Costa,79472,Valencia
-Paulinho,79624,Internacional
+Paulinho,79624,Primavera
 Paulo Miranda,79660,Palmeiras
 Nathaniel Clyne,79690,Crystal Palace
 Ciaran Clark,79754,Aston Villa
@@ -1100,7 +1102,7 @@ Cicinho,84323,Osvaldo Cruz
 Júnior Dutra,84324,Santo André
 Mehdi Mostefa,84402,AS Valence
 Victor Ibarbo,84425,Atlético Nacional
-Carlos Eduardo,84459,Ituano
+Carlos Eduardo,84459,São Bento
 Giovanni,84463,Marília
 Erik Lamela,84464,River Plate
 Leandro Amaro,84468,Villa Nova-MG
@@ -1491,7 +1493,7 @@ Jalal Hosseini,113227,Malavan FC
 Mislav Orsic,113284,Inter Zapresic
 José Ángel,113333,Sporting Gijón
 Esteban Andrada,113372,Lanús
-Mazola,113453,São Paulo
+Mazola,113453,Ituano
 Ivan Franjić,113467,Melbourne Knights
 Iker Muniain,113781,Athletic Bilbao
 Ander Herrera,113785,Real Zaragoza
@@ -1605,7 +1607,7 @@ Alan Costa,125001,Ferroviária
 Aziz Behich,125167,Melbourne Victory
 Gabriel Silva,125234,Rio Claro
 Jean Pablo,125238,Monte Azul
-Alex Henrique,125245,Velo Clube
+Alex Henrique,125245,Rio Preto
 Vladimir,125247,Santos
 Luciano Castán,125249,União São João
 Serginho,125250,Santos
@@ -1614,8 +1616,9 @@ Alex Alves,125265,Sertãozinho
 Fábio Sanches,125277,Mogi Mirim
 Baraka,125278,Penapolense
 Marcelinho,125279,São Paulo
-Silvinho,125298,Monte Azul
+Silvinho,125298,Corinthians
 Uillian Correia,125350,Rio Branco-PR
+Romarinho,125355,Rio Branco-SP
 Renato Alves,125379,Santa Clara
 Sidão,125397,Taboão da Serra
 Odair Lucas,125398,Rio Claro
@@ -1654,6 +1657,7 @@ Tomás Pina,126965,CD Móstoles
 Cléber Reis,126990,Legião
 Diogo Silva,127000,Nova Iguaçu
 Francesco Acerbi,127053,Pavia
+Antonio Caracciolo,127054,Pavia
 Leonardo Pavoletti,127062,Armando Picchi
 Mathias Autret,127073,Brest
 Everton Sena,127081,Santa Cruz
@@ -1664,6 +1668,7 @@ Lucas Sasha,127135,Grêmio Barueri
 Serginho Paulista,127146,São Paulo
 Guilherme Queiróz,127153,Monte Azul
 Kléver,127322,Fluminense
+Richard Almeida,127611,Santo André
 Wesley Matos,127890,Tupi
 Bernd Leno,127961,Stuttgart
 Josip Drmić,127962,Zurich
@@ -1681,8 +1686,9 @@ Tiago Santos,130303,Estoril Praia
 Diones,130350,Maranhão
 Hiroki Sakai,130368,Kashiwa Reysol
 Carlão,130507,Paulista
-Diego Jussani,130510,Brasilis
+Diego Jussani,130510,Amparo
 Christian Eriksen,130683,Ajax
+Zakaria Labyad,130695,PSV
 Juan Jesus,131528,Internacional
 Enner Valencia,131529,Emelec
 Gana Gueye,131636,Lille
@@ -1717,6 +1723,7 @@ Dominick Drexler,132488,Bayer Leverküsen
 Marvin Zeegelaar,132494,Ajax
 Andreas Samaris,132495,Panachaiki
 Bartosz Bereszynski,132555,Lech Poznan
+Nicolae Stanciu,132601,Unirea Alba Iulia
 Juninho,132696,Figueirense
 Roberto Firmino,132698,Figueirense
 Luiz Gustavo,132708,Palmeiras
@@ -1853,7 +1860,7 @@ Dener,137355,São Paulo
 Marcelo Rangel,137412,Cianorte
 Eloir,137477,Bacabal
 João Paulo,137505,Avaí
-Pio,137508,Icasa
+Pio,137508,Corinthians
 João Paulo,137595,Força
 Altemar,137624,Náutico
 Philip,137625,Náutico
@@ -1877,11 +1884,12 @@ Neto,138107,Grêmio Barueri
 Rhayner,138108,Grêmio Barueri
 Saphir Taider,138116,Grenoble
 Michail Antonio,138120,Reading
+Pol Fernández,138358,Boca Juniors
 Marcos Felipe,138394,Fluminense
 Marten de Roon,138645,Sparta Rotterdam
 Tiago Volpi,138651,São José-RS
 Marco Antônio,138654,São José-RS
-Walter,138661,XV de Jaú
+Walter,138661,Iraty
 Emerson,138662,Toledo
 Ricardinho,138666,Iraty
 Emilijus Zubas,138776,Ekranas
@@ -1913,6 +1921,7 @@ Carlinhos,141529,4 de Julho
 Bruno Peres,141580,Osasco Audax
 Jacob Murillo,141696,Olmedo
 Remo Freuler,141808,Winterthur
+Franco Vázquez,141936,Belgrano
 Éder Lima,142024,São Vicente
 Asier Illarramendi,142184,Real Sociedad
 Luis Garrido,142210,Savio
@@ -1983,6 +1992,7 @@ Sergi Gómez,147674,Barcelona
 Iván Balliu,147784,Barcelona
 Riyad Mahrez,147899,Quimper KFC
 Kevin Müller,147985,Hansa Rostock
+Nicolas Andrade,148000,Villa Nova-MG
 Nicola Sansone,148005,Bayern München
 Troost-Ekong,148089,FC Groningen
 Dennis Appiah,148091,Monaco
@@ -2141,7 +2151,7 @@ Michael Keane,156547,Manchester United
 Jesse Lingard,156549,Manchester United
 Nata,156672,Inter de Limeira
 Romário,156716,Osasco Audax
-Rafinha,156717,Osasco Audax
+Rafinha,156717,Osasco FC
 Ben Halloran,156722,Gold Coast
 Joshua Risdon,156723,Perth Glory
 Leo Spinazzola,156733,Juventus
@@ -2281,6 +2291,7 @@ Felipe Amorim,168168,Goiás
 Mateus Silva,168177,Sergipe
 Niclas Füllkrug,168210,Werder Bremen
 John Lennon,168231,Vila Nova
+Helton Leite,168622,JMalucelli
 Eduardo Brock,168623,Canoas
 Everaldo,168625,Grêmio
 Henal,168701,Força
@@ -2512,6 +2523,7 @@ Diogo Oliveira,194654,Rio Branco-AC
 Joílson,194659,Criciúma
 Ivan,194840,Ponte Preta
 Zack Steffen,195022,Freiburg
+Daniel Giraldo,195145,Deportivo Cali
 Bobby Reid,195229,Bristol City
 Rafael Fernandes,195321,Sporting
 Renato Veiga,195322,Sporting
@@ -2701,6 +2713,7 @@ Fabiano,211731,CENE
 Ludwig Augustinsson,211805,Brommapojkarna
 Héctor Herrera,211935,Pachuca
 Agustín Gutiérrez,212083,Caxias
+Luca Lezzerini,212095,Fiorentina
 Raul Prata,212119,XV de Piracicaba
 Daniel Amorim,212143,Aquidauanense
 Nermin Zolotic,212409,Zeljeznicar
@@ -2872,6 +2885,7 @@ Christian Walton,234849,Brighton & Hove Albion
 Daniele Rugani,235258,Juventus
 Marko Dmitrović,235349,Újpest FC
 Alan Empereur,235353,Livorno
+Federico Bernardeschi,235362,Fiorentina
 Conor Townsend,235521,Hull City
 Ivan Ordets,235562,Shakhtar Donetsk
 Javier Manquillo,235588,Atlético Madrid
@@ -2919,6 +2933,7 @@ Marcos Guilherme,238198,Athletico Paranaense
 Otávio,238205,Athletico Paranaense
 Bruno Mota,238226,Athletico Paranaense
 Antonio Carlos,238265,Corinthians
+Lucas Douglas,238270,Juventus-SP
 Iago Dias,238347,Atibaia
 João Denoni,238419,Palmeiras
 Lucas Crispim,238452,Santos
@@ -2973,6 +2988,7 @@ Perí,243270,CSA
 Adriano Paulista,243456,SEV Hortolândia
 Lucão,243635,Shonan Bellmare
 Janik Haberer,243636,SpVgg Unterhaching
+Dória,243713,Botafogo
 Bertotto,243714,Resende
 Moisés Ribeiro,243716,Corinthians
 Thiago Santos,243839,Sergipe
@@ -3443,6 +3459,7 @@ Luther Singh,300731,GAIS
 Diego Torres,301859,Chacarita Juniors
 Haris Belkebla,302070,Valenciennes
 Jesús Trindade,302103,Racing-URU
+Stefano Moreo,302107,Caronnese
 Serginho,302592,Estoril Praia
 Matías Kranevitter,302738,River Plate
 Chuba Akpom,302798,Arsenal
@@ -3451,6 +3468,7 @@ Kader Bamba,303222,CS Sedan
 Tosin Adarabioyo,303355,Manchester City
 Joshua Onomah,303364,Tottenham
 Artur,304255,JV Lideral
+Filip Krovinovic,304321,NK Zagreb
 Lourency,304369,JV Lideral
 Wanderson,304416,Americano-MA
 Guilherme Montóia,304562,Estrela Amadora
@@ -3601,6 +3619,7 @@ Nicolás Maná,328847,Universidad San Martín
 Saeid Ezatolahi,329590,Malavan FC
 Clayson,329722,União São João
 Bruno Santos,329804,Sourense
+Niclas Eliasson,330406,Falkenbergs FF
 Simão Bertelli,330506,Novo Hamburgo
 Laércio,330514,Lajeadense
 Elias,330554,São Luiz
@@ -3753,6 +3772,7 @@ Henrique,362995,Vasco
 Nolan Mbemba,363043,Lille
 Collins Fai,363077,Union Douala
 Mirko Maric,363373,NK Siroki Brijeg
+Jari Vandeputte,363392,Gent
 Stefano Sensi,363446,Cesena
 Hauke Wahl,363473,Holsten Kiel
 Budu Zivzivadze,363534,Dinamo Tbilisi
@@ -3772,6 +3792,7 @@ Kenedy,364323,Fluminense
 Pedro Henrique,364327,Goiás
 Dodô,364441,Atlético Mineiro
 Juan Martín Lucero,364446,Defensa y Justicia
+Arturo Calabresi,364472,Livorno
 Davide Calabria,364473,Milan
 Federico Dimarco,364475,Internazionale
 Federico Bonazzoli,364478,Internazionale
@@ -4004,11 +4025,13 @@ Fede Valverde,383442,Peñarol
 Marcelo Saracchi,383446,Danubio
 Bruno Miranda,383532,Universidad de Chile
 Henry Vaca,383533,The Strongest
+Bruno Bertinato,383535,Venezia
 Anderson,383536,Santa Cruz
 Zé Marcos,383537,Rad Beograd
 Rafael Santos,383540,Flamengo
 Caique,383545,São Paulo
 Mateus Vital,383546,Vasco
+Matheus Pereira,383550,Corinthians
 Vinícius Jaú,383551,Benfica
 Marcelo,383552,Cruzeiro
 Lincoln,383554,Grêmio
@@ -4081,7 +4104,7 @@ Rubens,391703,América Mineiro
 Bruno Sávio,391704,América Mineiro
 Guilherme Paraíba,391726,Queimadense
 Cláudio Falcão,391764,Independente de Limeira
-Rodrigo,391835,CENE
+Rodrigo,391835,Paraguaçuense
 Tchê Tchê,391846,Osasco Audax
 Arthur,391847,Bonsucesso
 Giorgos Kyriakopoulos,391867,Asteras Tripolis
@@ -4164,6 +4187,7 @@ Carlos Henrique,395126,Veranópolis
 Cyle Larin,395182,Orlando City
 Matheus Pato,395336,Fluminense
 Juliano,395357,XV de Piracicaba
+Luciano Acosta,395454,Boca Juniors
 Simone Bastoni,395461,Spezia
 Maxime Dominguez,395466,Servette
 Julian Weigl,395624,1860 München
@@ -4176,6 +4200,7 @@ Jean Butez,396273,Lille
 Fabian Bredlow,396431,Liefering
 Carlos Ponck,396550,Derby
 Kodjo Laba,396563,Anges Notsè
+Lucas Cunha,396612,XV de Piracicaba
 Pablo Galdames,396614,Unión Española
 Sergio Akieme,396620,Rayo Vallecano
 Rodrigo Andrade,397100,Paysandu
@@ -4191,6 +4216,7 @@ Capa,397754,Marcílio Dias
 Son Joon-ho,397791,Pohang Steelers
 Facundo Boné,397861,Fénix
 Lee Jae-Seong,397972,Jeonbuk Motors
+Renzo López,398255,Rentistas
 Philipe Sampaio,398327,Paulista
 Gabriel Leite,398328,Paulista
 Youssouf Koné,398358,Lille
@@ -4275,6 +4301,7 @@ Freddie Woodman,406724,Newcastle
 Lewis Cook,406726,Leeds United
 Matthias Bader,406731,Karlsruher SC
 Benedikt Gimber,406733,TSG Hoffenheim
+Justin Bijlow,406759,Feyenoord
 Steven Bergwijn,406771,PSV
 Gregor Kobel,406792,TSG Hoffenheim
 Noah Loosli,406796,Grasshoppers
@@ -4428,6 +4455,7 @@ Alex Meret,420887,Udinese
 Nemanja Radonjic,421026,Cukaricki
 Fosu-Mensah,421143,Manchester United
 Héctor Bustamante,421224,3 de Febrero
+Alan Benítez,421228,Libertad
 Judivan,421260,Cruzeiro
 João Mário,421283,FC Porto
 Vitinha,421284,FC Porto
@@ -4475,6 +4503,7 @@ Enis Bardhi,423353,Prespa Birlik
 Jefferson Luis,423385,Resende
 Dennis Hadzikadunic,423439,Malmö
 Kostas Tsimikas,423457,Olympiacos
+Aitor Cantalapiedra,423465,Barcelona
 José Lazo,423486,Real Madrid
 Borja Mayoral,423487,Real Madrid
 Javi Sánchez,423491,Real Madrid
@@ -4596,6 +4625,7 @@ Jailson,433669,Grêmio
 Matheus Nogueira,433671,Cuiabá
 Denis Zakaria,433707,Servette
 Mossoró,433795,Internacional
+João Silva,433867,Sporting
 Japhet Tanganga,433992,Tottenham
 Joe Willock,433998,Arsenal
 Reiss Nelson,434001,Arsenal
@@ -4606,6 +4636,7 @@ Silvère Ganvoula,434398,Raja Casablanca
 Fabricio Bustos,434501,Independiente
 Joe Aribo,434506,Staines Town
 Arthur Melo,434526,Grêmio
+Carlos Coronel,434527,Liefering
 John,434528,Santos
 Ryan Manning,434544,Mervue United
 Rômulo,434733,Artsul
@@ -4658,6 +4689,7 @@ Marcus Coco,440159,Guingamp
 Gianluca Scamacca,440313,Sassuolo
 Léo Natel,440498,São Paulo
 Róber Pier,440739,Deportivo La Coruña
+Chico da Costa,441069,Inter de Lages
 Daniel dos Anjos,441072,Figueirense
 Christian Kühlwetter,441333,Kaiserslautern
 Michele Di Gregorio,441538,AC Renate
@@ -4858,6 +4890,8 @@ Pape Cheikh,452695,Celta
 Iván Villar,452696,Celta
 Exequiel Palacios,452807,River Plate
 Germán Berterame,452810,San Lorenzo
+Carlos Cuesta,452844,Atlético Nacional
+Jorge Carrascal,452847,Millonarios
 Rodrigão,452862,Democrata de Governador Valadares
 Caíque,452865,Portuguesa
 Pervis Estupiñán,452874,LDU
@@ -4877,6 +4911,7 @@ Mamadou Loum,453037,Sporting Braga
 Moussa Wagué,453038,Eupen
 Patson Daka,453072,Nchanga Rangers
 Pedro Díaz,453147,Sporting Gijón
+Mateo Cassierra,453249,Deportivo Cali
 Cristian Tassano,453266,Danubio
 Gabrielzinho,453377,Linense
 Arilson,453695,Tupi
@@ -4939,7 +4974,7 @@ Welliton,457229,Oeste
 Gabriel Pec,457230,Vasco
 Mads Andersen,457299,Brondby
 Peter Shalulile,457322,Tura Magic
-Cristián Borja,457923,Cortuluá
+Cristián Borja,457923,Internacional de Palmira
 Jeff Reine-Adélaide,457934,Lens
 Andreas Olsen,457953,Stabaek
 Fran Navarro,458086,Valencia
@@ -4972,6 +5007,7 @@ Dennis Geiger,459774,TSG Hoffenheim
 Salih Ozcan,459776,FC Köln
 Niklas Schmidt,459778,Werder Bremen
 Johannes Eggestein,459779,Werder Bremen
+Adrian Semper,459799,Dinamo Zagreb
 Josip Brekalo,459805,Dinamo Zagreb
 Nikola Moro,459808,Dinamo Zagreb
 Harry Souttar,459817,Dundee United
@@ -5018,6 +5054,7 @@ Bruno Guimarães,463478,Osasco Audax
 Badr Benoun,463525,Raja Casablanca
 Achraf Bencharki,463528,Maghreb Fès
 Nayef Aguerd,463537,FUS Rabat
+Vakoun Bayo,463539,Stade d'Abidjan
 Robin Koch,463587,SV Eintracht Trier 05
 Teddy Teuma,463611,Hyères FC
 Ruan Renato,463969,Red Bull Brasil
@@ -5037,6 +5074,7 @@ Alef Manga,465287,Bandeirante
 Joe Worrall,465355,Nottingham Forest
 Caio Monteiro,465474,Vasco
 Harvey Barnes,465717,Leicester City
+Jakub Piotrowski,465834,Chemik Bydgoszcz
 Ryan Yates,465870,Nottingham Forest
 Matty Cash,465875,Nottingham Forest
 Marvin Mehlem,465946,Karlsruher SC
@@ -5279,6 +5317,7 @@ Johny,481433,Red Bull Brasil
 Nathanael Mbuku,481468,Stade de Reims
 Nascimento,481481,Fluminense
 Maycon Douglas,481514,Friburguense
+Renato Vischi,481517,Vicenza
 Zé Ricardo,481518,Fluminense
 Dantas,481535,Flamengo
 Jason Lokilo,481657,Crystal Palace
@@ -5320,6 +5359,7 @@ Moritz Jenz,483291,Fulham
 Brayan Lucumi,483670,Llaneros
 Daniel Vançan,483723,Gil Vicente
 Robert Sánchez,483777,Brighton & Hove Albion
+Wendel Lomar,483808,Avenir Béziers
 Dara O’Shea,483859,West Bromwich
 Marcus Forss,483864,West Bromwich
 Landry Dimata,483868,Oostende
@@ -5466,6 +5506,7 @@ Kamil Grabara,494418,Ruch Chorzów
 Matheus Rossetto,494441,Athletico Paranaense
 Gabriel Inocêncio,494444,Monte Azul
 Alisson Safira,494657,Foz do Iguaçu
+Warleson,494666,Sampaio Correa
 Mitchell van Bergen,494670,Vitesse
 Lucas Balardin,494696,Velo Clube
 Diogo Silva,494747,Atlético Diadema
@@ -5508,6 +5549,7 @@ Nahuel Molina,496584,Boca Juniors
 Michael Folorunsho,496631,Virtus Francavilla
 Matheus Santos,496668,Novoperário-MS
 Fabian Volpi,496690,Inter de Lages
+Betão,496714,Taubaté
 Mascote,496746,Tiradentes-CE
 Lucas Rocha,496785,Confiança
 Ilias Chair,496812,Lierse
@@ -5556,8 +5598,10 @@ Fabio Depaoli,499988,Chievo
 Renan Castro,500058,Ituano
 Yoichi Naganuma,500113,Sanfrecce Hiroshima
 Leandro Maciel,500132,Lanús
+Ignacio Ramírez,500156,Liverpool-URU
 Mathias Villasanti,500168,Cerro Porteño
 Billy Arce,500199,Independiente del Valle
+Julián Millán,500211,Internacional de Palmira
 Francisco Trincão,500256,Sporting Braga
 Caio Henrique,500317,Atlético Madrid
 Bruno Tabata,500344,Portimonense
@@ -5588,6 +5632,7 @@ Juninho Piauiense,501783,Sport
 Nonato,501831,Fortaleza
 Marquinho,501859,Caldas Novas
 José Martínez,502290,Deportivo JBL
+Christian Rivera,502456,Deportivo Cali
 Léo Príncipe,502600,Corinthians
 Paik Seung-ho,502607,Barcelona
 Petko Hristov,502634,Slavia
@@ -5595,6 +5640,7 @@ Veljko Birmancevic,502744,Partizan
 Dusan Vlahovic,502745,Partizan
 Abbas Ibrahim,502804,Paços de Ferreira
 Rafa Mújica,502904,Barcelona
+Francis Amuzu,503014,Anderlecht
 Dalberson,503130,Joinville
 Antoine Bernède,503204,PSG
 Devis Vásquez,503425,La Equidad
@@ -5634,6 +5680,7 @@ Rodrigo Ferreira,505547,Taboão da Serra
 Thiaguinho,505561,Juventus-SP
 Carlos Eduardo,505609,Criciúma
 Léo Pereira,505612,São Caetano
+Mateus Norton,505681,Aimoré
 Mathias Normann,505701,Bodo/Glimt
 Francisco Meixedo,505740,FC Porto
 Rodrigo Valente,505752,FC Porto
@@ -5642,6 +5689,7 @@ Iury,505798,Trindade
 Léo Sena,505800,Goiás
 Jefferson,505801,Goiás
 Thalles,505804,Goiás
+Idrissa Touré,505990,RB Leipzig
 Denilson,506145,Visão Celeste
 Jefinho,506172,ASSU
 Castro,506220,Olaria
@@ -5788,6 +5836,7 @@ Luís Haquin,515402,Oriente Petrolero
 Alphonso Davies,515548,Vancouver Whitecaps
 Kadu,515661,Fluminense
 Gui Beleza,515893,Gil Vicente
+Sandro Kulenovic,515930,Legia Warszawa
 Sendeski,516253,União Beltrão
 Kaio,516542,Goianésia
 Gabriel Henrique,516575,Genus
@@ -5798,6 +5847,7 @@ Marcelo Benevenuto,517153,Botafogo
 Bill,517157,Flamengo
 Tito,517226,Metropolitano
 Bruno Langa,517243,Maxaquense
+Benjamín Garré,517569,Manchester City
 Ayoub Boucheta,517715,Racing Casablanca
 Willean Lepo,517787,Macaé
 Zé Carlos,517920,Sinop
@@ -5840,6 +5890,7 @@ Caprini,520575,Juventude
 Duduh Silva,520580,Ceará
 Carlos Vinícius,520581,Caldense
 Marcelo,520582,São José-RS
+Baianinho,520600,Brusque
 Carlos Rodríguez,520865,Monterrey
 Emmanuel Dennis,520884,Zorya
 Jean Bellegarde,520898,Lens
@@ -5875,6 +5926,7 @@ Pierre Cornud,523002,Montpellier
 Alexander Bah,523006,Naesby
 Edson Álvarez,523225,América
 Carlos Neva,523282,Marbella FC
+Adam Bareiro,523301,Olimpia
 Antonio Galeano,523303,Rubio Ñu
 Murilo,523318,Cruzeiro
 Yeferson Quintana,523408,Peñarol
@@ -5883,6 +5935,7 @@ Manu Silva,523684,Feirense
 Timo Becker,523703,Rot-Weiss Essen
 Liam Millar,523744,Liverpool
 Cristián Romero,523852,Belgrano
+Michele Collocolo,523889,Cosenza
 Ryan Giles,523950,Wolverhampton
 Arijanet Muric,523956,Manchester City
 Djed Spence,524019,Fulham
@@ -5949,6 +6002,7 @@ Marcin Bulka,528444,Chelsea
 Christoph Klarer,528446,Southampton
 Gianluca Gaetano,528523,Napoli
 Cody Gakpo,528587,PSV
+Tomás Esteves,528592,FC Porto
 Maduka Okoye,528622,Sparta Rotterdam
 Ibrahima Diallo,528636,Monaco
 Jason Mbock,528643,Monaco
@@ -6014,6 +6068,7 @@ Yacine Adli,531440,PSG
 Dênis Júnior,531846,São Paulo
 Danilo Belão,531849,São Paulo
 Rodrigo Freitas,531912,São Paulo
+Torbjorn Heggem,531913,Ranheim IL
 Felipe Saraiva,531927,Ponte Preta
 Gabriel Novaes,531929,São Paulo
 Filip Stojilkovic,531977,FC Wil 1900
@@ -6065,6 +6120,7 @@ Gustavo Sá,537332,Famalicão
 Andrei Ratiu,537705,Villarreal
 Aymen Barkok,537753,Eintracht Frankfurt
 Abdelhamid Sabiri,537941,SF Siegen
+Gabriel Rojas,537992,San Lorenzo
 Tariq Lamptey,538184,Chelsea
 Caio Lopes,538305,Vasco
 Sergio Barcia,538319,Granada
@@ -6090,11 +6146,14 @@ Nedim Bajrami,540421,Grasshoppers
 Dominik Szoboszlai,540543,Red Bull Salzburg
 Sidney Lima,540834,Primavera
 Alfon González,541059,Albacete
+Corrie Ndaba,541144,Ipswich Town
 Álex Bermejo,541412,Espanyol
 Guilherme Mantuan,541588,Corinthians
 Hugo Magnetti,542101,Brest
+Marius Marin,542140,Politehnica Timisoara
 Alexis Mac Allister,542144,Argentinos Juniors
 Iván Angulo,542273,Envigado
+Herbert,542320,Inter de Lages
 Alesson,542322,Paraná
 Gabriel Furtado,542323,Paraná
 Rafael Furtado,542324,Paraná
@@ -6187,6 +6246,7 @@ Tharlis,547037,Chapecoense
 Edson Miranda,547090,Desportivo Brasil
 Iago Borduchi,547114,Internacional
 Maranhão,547190,Sampaio Correa
+Thiago Moraes,547207,Sertãozinho
 Gustavo Klismahn,547211,FC Alverca
 Rodrigo Muniz,547219,Flamengo
 Fabrício,547242,Red Bull Bragantino
@@ -6221,6 +6281,7 @@ Renan,547493,Náutico
 Wagninho,547496,Náutico
 Rhaldney,547497,Náutico
 Caio,547501,Athletico Paranaense
+Marcos Moser,547502,Coritiba
 Vitinho,547509,Athletico Paranaense
 Gabriel Mesquita,547510,Athletico Paranaense
 Jhonatan,547512,Red Bull Brasil
@@ -6288,6 +6349,7 @@ Danilo Boza,548210,Mirassol
 Matheus Piauí,548211,Mirassol
 Rafael Santos,548213,Mirassol
 Guilherme Castilho,548219,Mirassol
+Lucas Silva,548221,Mirassol
 Heitor Roca,548247,Ponte Preta
 Yuri,548253,Ponte Preta
 Camilo Reijers,548254,Ponte Preta
@@ -6394,6 +6456,7 @@ De Paula,550331,Nacional-SP
 Andy Irving,550386,Hearts
 Tomás Belmonte,550533,Lanús
 Martin Aguirregabiria,550603,Alavés
+Andrias Edmundsson,550633,B68
 Thomás Kayck,550708,Central
 Everton,550735,Campo Mourão
 Jackson,550973,Sete de Setembro-AL
@@ -6403,6 +6466,7 @@ Marcelo Alves,551121,Madureira
 Kennedy Boateng,551265,LASK Linz
 Neco Williams,551407,Liverpool
 Nathan Ferguson,551411,West Bromwich
+Dennis Johnsen,551479,Ajax
 Mady Camara,551596,Ajaccio
 Nouhou Tolo,551692,Seattle Sounders
 Felipe,551768,Londrina
@@ -6433,6 +6497,7 @@ Robert Rojas,552967,Guaraní-PAR
 Rodrigo Pollero,553038,Sud América
 Agustín González,553040,Sud América
 Facundo Labandeira,553047,Nacional
+Márcio Maranhão,553065,José Bonifácio
 Mailson,553111,Sport
 Mark-Anthony Kaye,553204,Louisville City
 Kelvin,553218,São José-RS
@@ -6509,18 +6574,22 @@ Facundo Colidio,556001,Sint-Truiden
 Benjamín Rollheiser,556004,River Plate
 Jackson Porozo,556034,Manta FC
 Joseph Espinoza,556038,LDU
+Alexis Duarte,556048,Cerro Porteño
 Alan Rodríguez,556052,Cerro Porteño
 Franco Israel,556067,Juventus
+Alan Rodríguez,556079,Defensor Sporting
 Santiago Rodríguez,556080,Nacional
 Facundo Torres,556087,Peñarol
 Zé Mateus,556224,Inter de Limeira
 Nuno Lima,556363,Paços de Ferreira
 Rodrygo,556364,Santos
+Yeison Guzmán,556419,Envigado
 Diego Lainez,556456,América
 Reggie Cannon,556461,FC Dallas
 Kauê,556481,Uberaba
 Mamadou Coulibaly,556646,Pescara
 Marcão,556657,Novo Hamburgo
+Jhilmar Lora,556709,Sporting Cristal
 Kim Min-jae,556743,Gyeongju KHNP
 Kim Moon-hwan,557083,Busan IPark
 Hamza Jelassi,557139,Olympique de Béja
@@ -6544,6 +6613,7 @@ Renyer,559061,Santos
 Alan Franco,559174,Independiente
 Robin Hack,559188,TSG Hoffenheim
 Pedro Vitor,559189,Sport
+Claudio Spinelli,559457,Tigre
 Pontus Almqvist,559549,IFK Norrköping
 Mayk,559591,América-RN
 Gustavo Coutinho,559607,Alcanenense
@@ -6690,6 +6760,7 @@ Denilson,569331,Santos
 Jesús Ferreira,569344,FC Dallas
 Chico Banza,569397,Leixões
 Ramon Tanque,569525,Americano
+Danilo Pereira,569578,Ajax
 Daiki Hashioka,569621,Urawa Reds
 Hiroki Ito,569625,Júbilo Iwata
 Hugo Souza,569633,Flamengo
@@ -6710,6 +6781,7 @@ Ivonei,570118,Santos
 Gabriel Pirani,570120,Santos
 Giovanni,570121,Ajax
 Andrey Quintino,570122,Santos
+Felipe Cardoso,570125,Santa Cruz
 Julien Le Cardinal,570295,Stade Briochin
 Matis Carvalho,570337,Montpellier
 Adrian Benedyczak,570356,Pogon Szczecin
@@ -6732,6 +6804,7 @@ Lilian Brassier,577007,Rennes
 Pastor,577465,Londrina
 Nicolas Cozza,580628,Montpellier
 Mohamed Aidara,580643,ASEC Mimosas
+Nicolas Kühn,581518,Ajax
 Largie Ramazani,582519,Manchester United
 Yaw Moses,582534,FC Arouca
 Sasa Kalajdzic,582571,SR Donaufeld
@@ -6782,6 +6855,7 @@ Ibrahima Koné,584886,Haugesund
 Nico Mantl,584888,SpVgg Unterhaching
 Johan Vásquez,584956,Cimarrones
 Facundo Zabala,584977,Alajuelense
+Mattéo Tramoni,585103,Ajaccio
 Ezequiel,585241,Botafogo
 Digão,585337,Americano
 Jaime Giraldo,585340,Independiente Medellín
@@ -6879,6 +6953,7 @@ Arnau Tenas,593575,Barcelona
 Adrián Bernabé,593582,Manchester City
 Álvaro Sanz,593583,Barcelona
 Riqui Puig,593586,Barcelona
+Kike Saverio,593588,Barcelona
 Nicolò Fagioli,593596,Juventus
 Orkun Kökçü,593633,Feyenoord
 Boris Popović,593682,Monaco
@@ -6907,7 +6982,7 @@ Mario Hernández,595253,Rayo Vallecano
 Hélio Varela,595462,Amora FC
 Edmond Tapsoba,595683,Vitória de Guimarães
 Ibrahima Camará,595685,Sporting Braga
-Andrés Colorado,596149,Cortuluá
+Andrés Colorado,596149,Internacional de Palmira
 Modibo Sagnan,596245,Lens
 Matheus Matias,596404,ABC
 Till Cissokho,596486,Bordeaux
@@ -7023,8 +7098,10 @@ Léo Linck,609902,Athletico Paranaense
 Piero Hincapié,610020,Independiente del Valle
 John Mercado,610026,Athletico Paranaense
 Jhoanner Chavez,610036,Independiente del Valle
+Gonzalo Tapia,610126,Universidad Católica
 Christian,610150,Athletico Paranaense
 Dylan Borrero,610177,Santa Fé
+Martin Baturina,610212,Dinamo Zagreb
 Santiago Ocampos,610219,Beitar Jerusalem
 Matías Galarza,610225,Vasco
 Diego Torres,610228,Olimpia
@@ -7033,9 +7110,11 @@ Rafael Teixeira,610491,Farense
 Pedro,610513,Portuguesa-RJ
 Joaquín Sosa,610540,Nacional
 Matías Arezo,610542,River Plate-URU
+Pedro Milans,610547,Juventud
 Matías Ocampo,610548,Defensor Sporting
 Mostafa Mohamed,610619,Zamalek
 Lameck Banda,610846,ZESCO United
+Simone Canestrelli,611190,AlbinoLeffe
 Róbert Bozeník,611213,MSK Zilina
 Mert Muldur,611251,Rapid Wien
 Domagoj Bradaric,611270,Hajduk Split
@@ -7062,6 +7141,7 @@ Alex Petxa,613971,Gernika
 Pedro Porro,614608,Girona
 Andrés Martín,614696,Córdoba
 Kévin van den Kerkhof,614922,AS Aulnoye
+Oliver Sorensen,614995,Midtjylland
 Matheus Alexandre,615019,Marília
 Sávio,615155,Monte Azul
 Chris Fuhrich,615164,FC Köln
@@ -7217,6 +7297,7 @@ Saldanha,622020,Osasco FC
 Iago Teles,622021,Osasco Audax
 Ignácio,622180,Força e Luz
 Álex Roldán,622464,Seattle Sounders
+Malthe Hojholt,622601,Aalborg BK
 Mikkel Kaufmann,622604,Aalborg BK
 Carlos,622800,Guarani
 Alessandro Zanoli,622807,Napoli
@@ -7231,6 +7312,7 @@ Chrigor,623654,Brasil de Pelotas
 Railan,623921,Jacuipense
 Everton Bala,624414,Flamengo-PE
 van den Berg,624460,Zwolle
+Christian Oliva,624471,Nacional
 Takuya Ogiwara,624499,Urawa Reds
 Hidemasa Morita,624515,Kawasaki Frontale
 Shuto Machino,624522,Giravanz Kitakyushu
@@ -7247,6 +7329,8 @@ Gabriel Neves,625078,Nacional
 Felipe Aguirre,625113,Itagüí Leones
 Sebastián Gómez,625122,Atlético Nacional
 Kevin Viveros,625126,América de Cali
+Johan Carbonero,625129,Once Caldas
+Isak Vural,625539,Frosinone
 Théo Fonseca,625559,FC Felgueiras 1932
 Luan Marchiori,625599,PSTC
 Kevem,625797,Remo
@@ -7296,6 +7380,7 @@ Firas Al-Buraikan,630655,Al Nassr
 Venícius,631085,Vitória da Conquista
 Vinicius Santana,631542,Brasil de Farroupilha
 Xeber Alkain,631659,Real Sociedad
+Islan,631857,São Domingos-AL
 Maxi Araújo,631995,Montevideo Wanderers
 Mohammed Salisu,632055,Valladolid
 Gustavo Marques,632463,América Mineiro
@@ -7327,6 +7412,7 @@ Rayan Aït-Nouri,636287,Angers
 Woyo Coulibaly,636304,Le Havre
 Himad Abdelli,636306,Le Havre
 Josué Casimir,636315,Le Havre
+Igor Pereira,636399,Internacional
 Kevin Agudelo,636605,Bogotá
 Yago Cariello,636734,Tupynambás
 Miguel Figueira,636894,Goiás
@@ -7502,6 +7588,7 @@ Anderson,648317,Ponte Preta
 Ramon,648319,Athletico Paranaense
 Thiago Andrade,648320,Bahia
 Wellissol,648329,Rio Branco-PR
+Luca Moro,648368,Padova
 Shaquil Delos,648395,FC Chambly
 Johnstone Omurwa,648431,Mathare United
 Christian,648563,Fluminense
@@ -7518,6 +7605,7 @@ Dudu,648824,Santos
 Antonio Sánchez,648840,Mallorca
 Pep Chavarría,648945,Figueres
 Adolfo Gaich,649112,San Lorenzo
+Adonis Frías,649185,Defensa y Justicia
 Adrián Martínez,649186,Defensores Unidos
 Valery Fernández,649196,Girona
 João Victor,649371,Ceará
@@ -7563,6 +7651,7 @@ José Hugo,651782,Farroupilha
 Ole Becker,651862,St. Pauli
 Patric Pfeiffer,651870,Darmstadt 98
 Moritz Kwarteng,651872,Hamburger SV
+Juan Portilla,652036,Universdad Popayán
 Dan N’Doye,652248,Lausanne-Sport
 Razvan Sava,652297,CFR Cluj
 Felix Bacher,652713,Wacker Innsbruck
@@ -7595,6 +7684,7 @@ Joe Gelhardt,654003,Wigan
 Carlos Maia,654072,EC Resende
 Federico Gattoni,654182,San Lorenzo
 Alfie Doughty,654216,Charlton Athletic
+Rúben Rodrigues,654413,Wilhelmina '08
 Antonino Gallo,654478,Lecce
 Yvann Maçon,654563,USL Dunkerque
 Wendson,654604,Sampaio Correa-RJ
@@ -7634,6 +7724,7 @@ Iván Jaime,657353,Málaga
 Antoñín Cortés,657355,Málaga
 Rodrigo Garro,657408,Instituto
 Tiago Parente,657461,Estoril Praia
+Santiago Sosa,657487,River Plate
 Fabiano Parisi,657699,Avellino
 Álvaro Barreal,658089,Vélez Sarsfield
 Agustín Palavecino,658748,Platense
@@ -7793,6 +7884,7 @@ Mounaim El Idrissy,674167,Ajaccio
 Mateus Buiate,674257,Votuporanguense
 Luis Phelipe,674260,Red Bull Brasil
 Nicolás Acevedo,674286,Liverpool-URU
+Emerson Galego,674293,1° de Maio
 Anass Salah-Eddine,674527,Ajax
 Castello Lukeba,674622,Lyon
 Estéban Lepaul,674623,Lyon
@@ -7821,6 +7913,7 @@ Leif Davis,679648,Leeds United
 Lucas Sena,679829,Palmeiras
 Anilson,679830,Aimoré
 Juan Díaz,679901,Independiente Medellín
+Young,680183,São Paulo
 Natanael,680852,Coritiba
 Luan Freitas,680854,Fluminense
 André,680856,Fluminense
@@ -7904,6 +7997,7 @@ Natan,685917,Flamengo
 Lázaro,685932,Flamengo
 João Gomes,685935,Flamengo
 Lucas Freitas,685962,Valladolid
+Nicolás Fonseca,686206,Novara
 Fabrício,686282,Brasil de Pelotas
 Sousa,686428,Botafogo
 Pedrinho,686492,Vitória
@@ -7929,6 +8023,7 @@ Keffel,688479,São Caetano
 Ánder Barrenetxea,688610,Real Sociedad
 Mor Ndiaye,688640,FC Porto
 Adrian Bajrami,688713,Benfica
+Ruan Souza,688977,Santo André
 João Pedro,688986,Santo André
 Belezi,688989,Corinthians
 David Nemeth,689090,SV Mattersburg
@@ -7996,6 +8091,7 @@ Gustavo Mantuan,691312,Corinthians
 Éder Monteiro,691317,Vila Nova
 Erick,691335,Vila Nova
 Bruninho,691446,Red Bull Brasil
+Léo Aragão,691449,Red Bull Bragantino
 Victor Ramon,691461,Guarani
 Vitão,691501,Betis FC
 Wesley Borges,691509,Ituano
@@ -8073,6 +8169,7 @@ Ewerton,693936,Botafogo
 Igor Souza,693937,Portuguesa
 Gabriel Venâncio,693961,Primavera
 Habraão,693963,Fortaleza
+José Enamorado,694055,Orsomarso SC
 Gustavo Silva,694119,Taquaritinga
 Jemmes,694121,Taquaritinga
 Zé Eduardo,694132,Visão Celeste
@@ -8144,11 +8241,13 @@ Abolfazl Jalali,702410,Saipa
 Lukas Hornicek,702563,Sporting Braga
 Lucas Rosa,702792,Juventus
 Nico Melamed,702981,Espanyol
+Loide Augusto,703296,Sporting
 Zito Luvumbo,703416,1º de Agosto
 Tim,703532,Criciúma
 Léo Realpe,703679,Independiente del Valle
 Toby Collyer,703717,Manchester United
 Edmilson Cambila,703813,Recreativo Libolo
+Domingos Andrade,703816,Interclube
 Raí,704016,Botafogo
 Arthur Sales,704071,Vasco
 João Carlos,704073,Criciúma
@@ -8158,6 +8257,8 @@ Konan Jocelyn,704560,Eupen
 Patryck,704617,São Paulo
 Juan Santos,704623,São Paulo
 Marquinhos,704625,São Paulo
+Leonel Picco,704815,Arsenal de Sarandí
+Rodrigo Villagra,705009,Rosario Central
 Nico Schlotterbeck,705379,Freiburg
 Antonio Bustamante,705510,DC United
 Odilon Kossounou,705541,Hammarby
@@ -8194,12 +8295,14 @@ Ivan Smolcic,707511,HNK Rijeka
 Ismael Boura,707696,Lens
 Kandet Diawara,707701,Lens
 Kevin Lomónaco,707733,Lanús
+Cristian Medina,707740,Boca Juniors
 Alan Velasco,707743,Independiente
 Daniel,707748,Fluminense
 Exequiel Zeballos,707749,Boca Juniors
 Philipp Treu,707754,Freiburg
 DG,708001,Resende
 Kayque,708017,Nova Iguaçu
+Cristian Olivera,708051,Rentistas
 Alexander Aravena,708086,Universidad Católica
 Julio Enciso,708098,Libertad
 Lucas Lima,708204,São Bento
@@ -8207,7 +8310,9 @@ Jeriel De Santis,708219,Caracas FC
 Jon Aramburu,708220,Deportivo La Guaira
 Guilherme Matos,708319,Grêmio Novorizontino
 Gebson,708364,CSA
+João Vitor,708365,Goiânia
 Fabrizio Peralta,708703,Cerro Porteño
+Santiago Moreno,709011,América de Cali
 Clayton Silva,709082,Lajeadense
 Lucas Oliveira,709198,Bangu
 Igor Maduro,709239,Ponte Preta
@@ -8218,6 +8323,7 @@ Vitor Becker,709593,Chapecoense
 Índio,709611,Goiás
 Breno,709613,Goiás
 Sacha Boey,709815,Rennes
+Marino Hinestroza,710020,Pachuca
 Benji Michel,710026,Orlando City
 Akor Adams,710057,Sogndal
 Takuro Kaneko,710086,Consadole Sapporo
@@ -8242,6 +8348,7 @@ Jacob Ondrejka,711743,Landskrona
 Marcelo Mineiro,712014,Ituano
 Matheus Aluísio,712016,Ituano
 Kevin,712030,Desportivo Brasil
+Igor,712042,Desportivo Brasil
 Luciano,712051,Red Bull Brasil
 Vitinho,712052,Desportivo Brasil
 Percy Liza,712112,Sporting Cristal
@@ -8280,6 +8387,7 @@ David Costa,714859,Lens
 Khalid Al-Ghannam,714973,Al-Qadisiyah
 Matheus Nascimento,714983,Botafogo
 Kauê,714986,Botafogo
+Gabriele Piccinini,715023,Reggio Audace
 Mateus Henrique,715040,América Mineiro
 Carlos Alberto,715042,América Mineiro
 Rodriguinho,715043,América Mineiro
@@ -8322,6 +8430,7 @@ Wesley Pomba,716389,Grêmio
 Gustavo Martins,716393,Grêmio
 Ameen Al-Dakhil,716396,Standard Liège
 Mateus Sarará,716397,Grêmio
+Thiago Beltrame,716407,Grêmio
 Hugo Siquet,716415,Standard Liège
 Lucas Alves,716416,São Luiz
 Matheus Araújo,716431,Corinthians
@@ -8374,6 +8483,7 @@ Marcos Vinícius,717173,Operário Ferroviário
 Anthoni,717198,Internacional
 Vinicius Mello,717217,Internacional
 Ruan Carvalho,717226,Operário Ferroviário
+Kauan Faria,717229,Chapecoense
 Bruno Menezes,717230,Inter de Limeira
 Daniel Júnior,717241,Cruzeiro
 Stevanato,717245,Ituano
@@ -8399,8 +8509,10 @@ Matheus França,717783,Flamengo
 Petterson,717792,Flamengo
 Matheus Gonçalves,717795,Flamengo
 Arthur,717800,Fluminense
+Alessio Furlanetto,718092,Lazio
 Wesley Santos,718141,Mirassol
 Diego Miticov,718153,Osasco Audax
+Dyogo Alves,718178,Flamengo
 Ian Custódio,718183,Palmeiras
 Roger Fellipo,718273,Água Santa
 Enzo Le Fée,718416,Lorient
@@ -8411,9 +8523,11 @@ Vinicius Yuji,718755,Guarani
 Alemão,718816,Portimonense
 Thiago Lopes,718883,Ponte Preta
 Chiheb Labidi,718911,Club Africain
+Patrick Silva,718974,Atlético Mineiro
 Erick Marcus,718991,Vasco
 Lucas Eduardo,718996,Vasco
 Everton,719073,Grêmio Novorizontino
+Davi Schuindt,719074,Fluminense
 Renan Silva,719084,Atlético Goianiense
 Alistair Johnston,719150,Vaughan Azzurri
 Cipriano,719285,Fluminense
@@ -8430,9 +8544,11 @@ Dodô,720517,Barretos
 Ramon,720519,Oeste
 Edgar,720520,Botafogo-SP
 Alix Vinicius,720559,Tigres do Brasil
+Andrea Ghion,720596,Sassuolo
 Aimar Oroz,720615,Osasuna
 Facundo Pellistri,720659,Peñarol
 Victor Hugo,720721,Flamengo
+Léo Jacó,720750,Nova Iguaçu
 Lilian Egloff,720829,Stuttgart
 Lucas Adell,720956,Madureira
 Alexis Beka Beka,720974,Caen
@@ -8501,6 +8617,7 @@ Zé Vitor,725984,Belenenses
 Diego Rodrigues,726083,Sporting Braga
 Índio,726089,Oeste
 Christian Eto'o,726104,Inter de Bebedouro
+Carlos Eduardo,726188,Corinthians
 Giovanni Reyna,726304,Borussia Dortmund
 Iverton,726400,Tiradentes-CE
 Leonardo Cerri,726434,Juventus
@@ -8518,6 +8635,7 @@ Lorenzo Lucca,727054,Palermo
 Giuseppe Ciocci,727086,Cagliari
 Moisés Caicedo,727155,Independiente del Valle
 Arthur Chaves,727167,Avaí
+Edoardo Corvi,727171,Parma
 Pedro Ortiz,727290,Atlético Baleares
 John Tolkin,727298,New York Red Bulls
 Tanner Tessmann,727557,FC Dallas
@@ -8531,6 +8649,7 @@ Eli Júnior,728630,Atlético Goianiense
 Juan Cabal,728632,Atlético Nacional
 Miguel Silva,728930,Mirassol
 Ruan Santos,729057,Cruzeiro
+Gustavo Caballero,729670,Deportivo Capiatá
 Matthew Hoppe,729748,Schalke 04
 José Calderón,730246,Real Betis
 Rodri Sánchez,730247,Real Betis
@@ -8548,6 +8667,7 @@ Sotiris Alexandropoulos,730898,Panathinaikos
 Felipe Santos,731240,Ituano
 Vinicius Pereira,731259,Red Bull Bragantino
 Ben Voll,731267,FC Viktoria Köln
+Santiago Ramos,733142,Barcelona
 Adrien Lebeau,733427,Strasbourg
 Cristian Devenish,733529,Atlético Nacional
 Rafael Pontelo,734049,Leixões
@@ -8562,6 +8682,7 @@ Iqraam Rayners,735669,Santos Cape Town
 Thauan Lara,735795,Internacional
 Ricardo Cerqueira,735849,Capivariano
 Matheus Guilherme,735870,Barretos
+Balão,735973,Moto Club
 Guilherme Christino,736135,Operário Ferroviário
 Eliedson,736212,Criciúma
 Vitor Gonçalves,736220,Juventude
@@ -8572,6 +8693,7 @@ Victor Hugo,736612,Desportivo Brasil
 Tommaso Barbieri,736679,Novara
 Giacomo Quagliata,736744,Pro Vercelli
 Victor Guzmán,736919,Tijuana
+Jefté,736939,APOEL
 Marcelinho,736946,Palmeiras
 Gastón Benavídez,737107,Tiro Federal Morteros
 Pedrinho,737137,Flamengo
@@ -8600,6 +8722,7 @@ Amine Adli,739785,Toulouse
 Henri Koudossou,739846,FC Memmingen
 Rassoul Ndiaye,739873,Sochaux
 Bart Verbruggen,740106,Anderlecht
+Cas Odenthal,740110,NEC
 Michel,740128,Palmeiras
 Davis Silva,740363,São José-RS
 Enzo Barrenechea,740418,Juventus
@@ -8641,10 +8764,12 @@ Gustavo Santos,742669,Avaí
 Wesley,742671,Atlético Tubarão
 Emerson Negueba,742764,Queimadense
 Zé Vitor,743106,Vasco
+Juan Nardoni,743126,Unión
 Salis Samed,743137,Clermont
 Kevin Spadanuda,743225,FC Aarau
 Rodriguinho,743295,São Paulo
 Felipe Negrucci,743313,São Paulo
+Ythallo,743404,Toronto
 Illian Hernández,743599,Mineros Zacatecas
 João Moreira,743735,São Paulo
 Caio Matheus,743743,São Paulo
@@ -8658,6 +8783,7 @@ Richard Rios,744267,Flamengo
 Sinaly Diomandé,744310,Lyon
 Fabian Rüdlin,744411,Freiburg
 Léo Ataíde,744821,Athletico Paranaense
+Rafael Monti,744907,Acassuso
 Cenk Ozkacar,745053,Altay
 Emerson Rodríguez,745148,Millonarios
 Naouirou Ahamada,745321,Stuttgart
@@ -8696,6 +8822,7 @@ Alejandro Garnacho,748731,Manchester United
 Marc Tenas,748737,Atlético Madrid
 Fabio Miretti,748750,Juventus
 Dane Scarlett,748785,Tottenham
+Sadik Fofana,748805,FC Nürnberg
 Ayman Azhil,748808,Bayer Leverküsen
 Giorgio Cittadini,748934,Atalanta
 Lukás Vorlický,748943,Atalanta
@@ -8722,6 +8849,7 @@ Adrián Corral,750396,Atlético Madrid
 Itambé,750490,Náutico
 Nassim Chadli,751000,Nimes
 Marcel Ratnik,751188,Olimpija Ljubjana
+Tjas Begic,751196,ND Gorica
 Depú,751344,Académica do Lobito
 Jay Stansfield,751494,Fulham
 Diego Collado,751636,Villarreal
@@ -8780,9 +8908,11 @@ Trivante Stewart,760666,UWI
 Alexandro Bernabei,760776,Lanús
 Carlos Eduardo,760810,Brusque
 Issa Soumaré,760861,Génération Foot
+Alex Bruno,760903,Vitória das Tabocas
 Yan Phillipe,761025,Atlético Mineiro
 Neto,761391,Goiás
 Adsson,761419,CRB
+Filippo Rinaldi,761436,Parma
 Léo Gaúcho,761833,Santa Cruz
 Cameron Peupion,761942,Brighton & Hove Albion
 Cesare Casadei,762066,Chelsea
@@ -8799,6 +8929,8 @@ Boubacar Traoré,763206,Metz
 Kacper Urbanski,763448,Lechia Gdansk
 Gean Carlos,763627,Sport
 Tidjany Touré,764439,FC Dordrecht
+Maik,764931,São Paulo
+Paulinho,764935,São Paulo
 Matheus Alves,764943,São Paulo
 Sonny Perkins,765102,West Ham
 Miki Bosch,765586,Valencia
@@ -8816,7 +8948,13 @@ Tawanda Chirewa,768062,Ipswich Town
 Patrick Wimmer,768672,Austria Wien
 Marlon Mustapha,768673,Mainz
 Jérémy Le Douaron,768849,Stade Briochin
+Nicolas,768895,São Paulo
 Igão,768899,São Paulo
+Lucca,768903,São Paulo
+Bruno Baldini,768906,Avaí
+Pedro Bezerra,768910,São Paulo
+Tetê,768911,São Paulo
+Pedro Ferreira,768915,São Paulo
 Arouna Sangante,769549,Le Havre
 Emerson,770337,Esportivo
 Fabio Chiarodia,770449,Werder Bremen
@@ -8830,6 +8968,7 @@ Zinédine Ould-Khaled,771539,Angers
 Stefan Mitrovic,771847,Radnicki Nis
 Borech,772002,FC Cascavel
 Paulo Baya,772006,FC Cascavel
+Rodrigo Castillo,772028,Gimnasia
 Mattia Viti,772216,Empoli
 Georges Mikautadze,772326,Metz
 Ilario Monterisi,772400,Lecce
@@ -8838,7 +8977,10 @@ Ayrton Costa,772505,Independiente
 Lucho Vega,772534,Estoril Praia
 Agustín Álvarez,772547,Peñarol
 Alejo Cruz,772556,Peñarol
+Emerson Batalla,772712,América de Cali
 Emanuel Emegha,772733,Sparta Rotterdam
+Igor Felisberto,772880,São Paulo
+João Damião,772930,Ponte Preta
 Yerson Mosquera,773029,Atlético Nacional
 Kaide Gordon,773052,Derby County
 Juanlu Sánchez,773065,Sevilla
@@ -8846,9 +8988,11 @@ Carlos Álvarez,773067,Sevilla
 Fran Pérez,773496,Valencia
 Nicolás Quagliata,773542,Montevideo Wanderers
 Nicolò Savona,773716,Juventus
+Kieron Bowie,774132,Raith Rovers
 Isaac Price,774282,Everton
 Abde Ezzalzouli,774679,Hércules
 Rwan,774838,Santos
+Álex Sala,774944,L'Hospitalet
 Kauan,774997,Água Santa
 Luiz Filipe,775032,Atlético Mineiro
 Vilar,775039,Maringá
@@ -8892,6 +9036,7 @@ Cho Gue-sung,779265,FC Anyang
 Mehdi Moubarik,779302,FUS Rabat
 Osaze De Rosario,779762,Ruch Vynnyky
 Theofanis Bakoulas,780026,Rio Ave
+Felipe Loyola,780062,Fernández Vial
 Ramón Sosa,780063,Atlético Tembatary
 Fer Niño,780265,Villarreal
 André Candeias,780377,Farense
@@ -8918,6 +9063,7 @@ Florian Wirtz,782525,Bayer Leverküsen
 Martin Satriano,782534,Internazionale
 Jason Bahamboula,782648,Vitória de Guimarães
 Cauan Barros,782649,Vasco
+Gastón Ávila,782825,Boca Juniors
 Janis Antiste,783282,Toulouse
 Everson,783357,Coruripe
 Álvaro,783388,Guarani
@@ -8927,6 +9073,8 @@ Mohamed Touré,783654,Adelaide United
 Charlie Cresswell,783760,Leeds United
 Moises Mosquera,783838,Marítimo
 Jonas Urbig,784068,FC Köln
+Omri Gandelman,784141,Maccabi Netanya
+Erick Noriega,784206,Shimizu S-Pulse
 Yuito Suzuki,784208,Shimizu S-Pulse
 Joe Whitworth,784338,Crystal Palace
 Thiago Borbas,784423,River Plate-URU
@@ -8975,6 +9123,7 @@ Yago Santos,790119,Palmeiras
 Vitinho,790120,Atlético Mineiro
 Isaac,790121,Atlético Mineiro
 Jailson,790124,CRB
+Kauê,790126,Corinthians
 Léo Mana,790129,Corinthians
 Zinho,790175,Grêmio
 João Ramos,790194,Grêmio
@@ -8985,11 +9134,14 @@ Mateus Lusuardi,790202,Frosinone
 Alexiel,790213,Santo André
 Patrick Verhon,790214,Bahia
 Mycael,790240,Athletico Paranaense
+Lucca Prior,790287,Fortaleza
 João Pedro,790291,Charlotte FC
 Denzel,790396,Ituano
 Matheus Xavier,790401,Cruzeiro
 Pedrão,790402,Cruzeiro
+Gabriel Werner,790452,Chapecoense
 Guilherme Bastos,790501,Ceará
+Pedro Felipe,790506,Juventus
 Breno,790514,Vitória
 Charlys,790524,Vitória
 Mina,790528,Goiás
@@ -8999,6 +9151,7 @@ Igor Jesus,790543,Flamengo
 Gustavinho,790548,Red Bull Bragantino
 Weslley Patati,790584,Santos
 Hyan,790623,Santos
+Ryan Guilherme,791201,Boavista-RJ
 Newton Williams,791712,Costa del Este
 Léo Reis,794440,Coimbra-MG
 Juan Pablo,795233,Goiás
@@ -9020,18 +9173,21 @@ Yassin Belkhdim,809795,FC Mantois 78
 Pau Victor,809947,Girona
 Ibrahima Kébé,809948,Girona
 Alieu Fadera,809985,Real de Banjul
+Nikola Stulic,810380,Partizan
 Paul Joly,810764,Amiens
 Abdul Awudu,810793,Albacete
 Amin Sarr,811628,Malmö
 Filippo Terracciano,812208,Hellas Verona
 Ardon Jashari,812273,Luzern
 Baptiste Roux,812400,Guingamp
+Laurs Skjellerup,812486,Randers
 Mamadou Tounkara,812850,JA Drancy
 Niklas Pyyhtiä,812886,TPS Turku
 Lucas Maceió,813577,CRB
 Unai Dufur,813876,CD Vitoria
 Nejc Gradisar,814030,NK Bravo
 Cadu,814074,Atlético Mineiro
+Rafael Obrador,814112,Mallorca
 Oscar Vilhelmsson,814273,IFK Goteborg
 Tio Cipot,815300,NS Mura
 Ricardo Visus,815303,Real Betis
@@ -9050,6 +9206,7 @@ Nemanja Jovic,817884,Partizan
 Mohamed Abdelmonem,817977,Al-Ahly
 Warren Kamanzi,818189,Rosenborg
 Mohamed Moufid,819130,FAR Rabat
+Lucas Monzón,819312,Danubio
 Diego Hernández,819317,Montevideo Wanderers
 Jayden Adams,819604,Stellenbosch FC
 Mathys Tel,819733,Rennes
@@ -9066,6 +9223,7 @@ Yoann Cathline,820405,Guingamp
 Ismael Doukouré,820406,Valenciennes
 Sékou Mara,820573,Bordeaux
 Carlos Sánchez,820656,Mineros Zacatecas
+Kerwin Vargas,820692,Feirense
 Salim Ben Seghir,821282,Nice
 Mohamed-Ali Cho,821356,Angers
 Saidou Sow,821357,Saint-Étienne
@@ -9086,6 +9244,7 @@ Caleb Wiley,823559,Atlanta United
 Fran Delgado,823569,Real Betis
 Arsen Zakharyan,823613,Dynamo Moskva
 Rocco Reitz,823621,Borussia M'gladbach
+Jamil Siebert,823628,Fortuna Düsseldorf
 Théo Le Bris,823692,Lorient
 Pablo Pagis,823716,Lorient
 Carlos Forbs,823859,Manchester City
@@ -9114,6 +9273,7 @@ Chadi Riad,825101,Barcelona
 Yeferson Rodallega,825120,Envigado
 Miguel Monsalve,825135,Independiente Medellín
 Daniel Luna,825138,Deportivo Cali
+Edoardo Iannoni,825267,Trastevere
 Rico Lewis,825291,Manchester City
 Álvaro Fernández,825305,Manchester United
 Luke Harris,825330,Fulham
@@ -9162,11 +9322,13 @@ Paulinho,829323,América Mineiro
 Adyson,829326,América Mineiro
 Luis Guilherme,829332,Palmeiras
 Endrick,829333,Palmeiras
+Felipe Longo,829356,Corinthians
 Arnau Martinez,829462,Girona
 Japa,829489,Cruzeiro
 Deivid Washington,829501,Santos
 Robert,829503,Cruzeiro
 Diego Caito,829511,Goiás
+Paulo Roberto,829513,Vitória
 Cacá,829552,Chapecoense
 Alexsander,829609,Fluminense
 Junior Mwanga,830724,Bordeaux
@@ -9193,8 +9355,10 @@ Igor França,831848,Londrina
 Lipe,832005,Avaí
 Rares Ilie,832006,Rapid Bucuresti
 James McConnell,832102,Liverpool
+Martin Vitík,832236,Sparta Praha
 Cauê Raphael,832552,Guarani
 Franco Carboni,832567,Cagliari
+Lorenzo Bernasconi,832606,Atalanta
 Abde Rebbach,832774,CD San Ignácio
 Alessandro Marcandalli,832821,Giana Erminio
 Sota Kitano,832878,Cerezo Osaka
@@ -9244,11 +9408,13 @@ Ousmane Camara,836054,Auxerre
 Hudson,836157,Portuguesa
 Alonso Aceves,836289,Pachuca
 Matheus Maia,836321,Ituano
+Franco Catarozzi,836347,Torque
 George Earthy,836384,West Ham
 Vitor Roque,836402,Cruzeiro
 Miguel Brau,836547,Granada
 Daniel Fila,836929,Zbrojovka Brno
 Vanja Vlahovic,836992,Atalanta
+Rosivan,837190,Tuna Luso
 Yannik Engelhardt,837210,Werder Bremen
 Andrey,837490,Avaí
 Nicolai Remberg,837496,Preussen Munster
@@ -9268,6 +9434,7 @@ Warren Bondo,840020,Nancy
 Merlin Rohl,840132,FC Ingolstadt 04
 João Pedro,840211,Botafogo-SP
 Tortello,840213,Botafogo-SP
+Otávio Costa,840233,Cruzeiro
 Simioni,840408,Cruzeiro-RS
 Caio Mazo,840484,Guarani
 John Joe,840547,Getafe
@@ -9336,6 +9503,7 @@ David Torres,849026,Valladolid
 Martial Godo,849413,Fulham
 Simon Adingra,849575,Nordsjaelland
 Ian Fray,849754,Inter Miami
+Romano Mussolini,850412,Pescara
 Julien Lomboto,850439,Strasbourg
 Nordine Kandil,850443,Strasbourg
 Oussama Targhalline,850465,Marseille
@@ -9355,6 +9523,7 @@ Etienne Eto’o,852221,UD Poblense
 Fuki Yamada,852250,Kyoto Sanga
 Alejo Dramisino,852508,Atlanta
 Nasser Djiga,852571,Basel
+Rafik Belghali,852602,Lommel SK
 Fatawu Issahaku,852744,Dreams FC
 Alaa Bellaarouch,852822,Strasbourg
 Jake O’Brien,852955,Cork City
@@ -9396,8 +9565,10 @@ Ruan Carlos,857315,Fluminense-PI
 Jordan James,857449,Birmingham City
 Kaio César,857522,Coritiba
 Yáser Asprilla,858162,Envigado
+Samuele Angori,858181,Perugia
 Andrea Mazza,858295,Monza
 Mandela Keita,858314,OH Leuven
+Lucas Villalba,858319,Tacuarembó
 Mason Burstow,859758,Charlton Athletic
 Ollie Arblaster,859768,Sheffield United
 Will Osula,859775,Sheffield United
@@ -9406,6 +9577,9 @@ Abdoulaye Ndiaye,860305,Dakar Sacré-Coeur
 Moïse Dion,860319,AFE
 Will Lankshear,860418,Tottenham
 Ismael Gharbi,860843,PSG
+Alan Saldivia,860872,Colo-Colo
+Franco Rossi,860875,Tacuarembó
+Ignacio Sosa,860878,Fénix
 Mamady Bangré,861587,Toulouse
 Álvaro Aceves,862077,Valladolid
 Baïla Diallo,862250,Clermont
@@ -9414,6 +9588,7 @@ Eros Mancuso,862334,Boca Juniors
 Nicolás Valentini,862335,Boca Juniors
 Sydie Peck,862576,Sheffield United
 Alejo Veliz,862670,Rosario Central
+Tarik Muharemovic,862676,Wolfsberger AC
 Jefferson,862689,Vila Nova
 Roberto Fernández,863403,Málaga
 Lucas Chávez,863420,Bolívar
@@ -9428,6 +9603,7 @@ Arda Güler,864341,Fenerbahçe
 Antoine Mendy,864403,Nice
 Hugo Sotelo,864412,Celta
 Julius Beck,864534,SonderjyskE
+Matheus Cecchini,864624,Virtus Entella
 Marko Milovanovic,864740,Partizan
 Kayke,865116,Corinthians
 Breno Bidon,865117,Corinthians
@@ -9438,6 +9614,9 @@ Alisson,865191,Atlético Mineiro
 GB,865208,Vasco
 Leandrinho,865213,Vasco
 Tiago,865301,Bahia
+Viery,865344,Grêmio
+Gustavo Henrique,865390,Santos
+Gustavo Santana,865392,EC São Bernardo
 Chiqueti,865414,Athletico Paranaense
 Léo Derik,865422,Athletico Paranaense
 Daniel,865574,Atlético Goianiense
@@ -9462,11 +9641,14 @@ Figueiredo,867482,Palmeiras
 Jhon Solis,867604,Atlético Nacional
 Brahian Palacios,867610,Atlético Nacional
 Bertug Yildirim,867758,Sariyer
+Nicolo Bertola,867933,Spezia
 Sacha Delaye,867943,Montpellier
+Alan Minda,868023,Independiente del Valle
 Antonio Nusa,868079,Stabaek
 Jordan Majchrzak,868259,Legia Warszawa
 Santiago Homenchenko,868419,Peñarol
 Thomas Kastanaras,868567,Stuttgart
+Joaquín Lavega,868582,River Plate-URU
 Cocote,868664,Iranduba
 Mohamed Belloumi,869133,MC Oran
 Obed Vargas,869386,Seattle Sounders
@@ -9474,12 +9656,15 @@ Kevin Saucedo,869643,Real Monarchs
 Hugo Leonardo,870035,Ska Brasil
 Eliseu Manuel,870048,Guarani
 Dieguinho,870051,Sport
+Gilberto dos Santos,870241,Athletico Paranaense
 Roger Fernandes,870456,Sporting Braga
 Marciano Tchami,870469,Almería
 Yvandro Borges,870891,Borussia M'gladbach
 Júlio Dabó,870915,Boavista
+Julio Fidelis,871208,Fluminense
 Esquerdinha,871212,Fluminense
 Kauã Elias,871215,Fluminense
+Juan Rodrigues,871220,Ponte Preta
 Mamadou Fall,871290,Los Angeles FC
 Luiz Gustavo,871365,Avaí
 David Antunes,871422,Chapecoense
@@ -9489,6 +9674,7 @@ Alysson Edward,872948,Grêmio
 Nelson Deossa,873154,Atlético Huila
 Jan Lucumí,873163,Boca Juniors de Cali
 Felipe Guimarães,873951,Coritiba
+Gustavo Mancha,874375,Fortaleza
 Saba Goglichidze,874403,Torpedo Kutaisi
 Bilal Nadir,874711,Marseille
 Rio Nitta,874988,Sagan Tosu
@@ -9504,6 +9690,8 @@ Adam Obert,876835,Cagliari
 James Abankwah,877144,St. Patrick
 João Barros,877811,Boavista
 Tijjani Noslin,878678,USV Hercules
+Nicolò Cavuoti,878951,Cagliari
+Gioele Zacchi,878959,Sassuolo
 Williot Swedberg,879119,Hammarby
 Jadson,879324,Cuiabá
 Rodrigo,879354,SESP Samambaense
@@ -9538,11 +9726,13 @@ Semir Telalovic,883215,SSV Ehingen-Süd
 Marcus Muller,883295,FC Augsburg
 Félix Lemaréchal,883625,Monaco
 Javi Guerra,883996,Valencia
+Kewen,884001,Guarani
 Ruan Carlos,884221,Botafogo-SP
 Vitor Hugo,884301,Ponte Preta
 Caetano,884308,SC Salgueiros
 Nathan Camargo,884515,Red Bull Bragantino
 José Carlos,884521,Ituano
+Kevyn,884522,Red Bull Bragantino
 Enzo Rocha,884528,Grêmio Novorizontino
 Kaíque,884529,Ituano
 David,884583,Água Santa
@@ -9554,6 +9744,7 @@ Elias Saad,885011,Buxtehuder SV
 Cauari,885113,Votuporanguense
 David Braga,885252,Desportivo Brasil
 Brayann,885276,FCA 04 Darmstadt
+Tarcísio,885279,Capivariano
 Antoine Hainaut,885700,US Boulogne
 Sam Curtis,885719,St. Patrick
 Diego Coppola,886184,Hellas Verona
@@ -9577,14 +9768,17 @@ Denilson,888891,Guarany Bagé
 David Jurásek,888928,Zbrojovka Brno
 Issa Doumbia,889152,AlbinoLeffe
 Diego Ferreira,889392,Náutico
+Iago Teodoro,889423,Flamengo
 Yannik Luhrs,889593,Hannover 96
 Brandão,889631,Londrina
+Larson,889693,Palmeiras
 Axel Guessand,889734,Nancy
 Daniel Sales,889802,Flamengo
 Archie Gray,889824,Leeds United
 Lewis Miley,889837,Newcastle
 Ben Parkinson,889839,Newcastle
 Omari Kellyman,889851,Aston Villa
+Kauan Jesus,890014,Internacional
 Pedro Severino,890185,Botafogo-SP
 Henrique Carmo,890220,São Paulo
 William Gomes,890221,São Paulo
@@ -9596,6 +9790,7 @@ Benedetti,890351,Palmeiras
 Diego Borges,890359,Amazonas FC
 Ricardo Mathias,890363,Internacional
 Tavinho,890372,Grêmio Novorizontino
+Diego Galo,890385,Grêmio Novorizontino
 Faride Alidou,890482,Hamburger SV
 Rian,890674,Vila Nova
 Buiú,890732,Noroeste
@@ -9612,6 +9807,7 @@ Sanoussy Ba,891157,RB Leipzig
 Lukas Ambros,891238,Wolfsburg
 Alexis Tibidi,891323,Stuttgart
 Caio Maia,891326,Atlético Mineiro
+Marcelinho,891328,Red Bull Bragantino
 Denis,891334,Portuguesa
 Michael Golding,891445,Chelsea
 Friday Etim,891458,FC Vizela
@@ -9627,9 +9823,11 @@ Thauan,892589,América Mineiro
 Lucas Ferreira,892613,São Paulo
 Rafael Freitas,893394,Guarani
 Wallace Yan,893570,Flamengo
+Paulo Roberto,893708,Fortaleza
 Brenno Pereira,893833,Operário Ferroviário
 Jhonnatan Silva,893942,América Mineiro
 Miro,894143,ASA-ANG
+Gustavo Sciencia,894531,Portuguesa
 Léo Porfírio,894532,Guarani
 Pelayo Fernández,895080,Barcelona
 Amine Messoussa,895362,Lille
@@ -9653,6 +9851,7 @@ Aleix Garrido,896315,Barcelona
 Xavier Moreno,896316,Valladolid
 Estanis,896321,Barcelona
 Álex Valle,896327,Barcelona
+Anthony Valencia,896374,Independiente del Valle
 Jorge Pascual,896410,Villarreal
 Pau Cabanes,896411,Villarreal
 Tommaso De Nipoti,896436,Atalanta
@@ -9675,6 +9874,7 @@ Nico Paz,896954,Real Madrid
 Raúl Asencio,896956,Real Madrid
 Álex Jiménez,896958,Real Madrid
 Víctor Muñoz,896959,Real Madrid
+Semih Kilicsoy,896967,Besiktas
 Demir Tiknaz,896977,Besiktas
 Emirhan Ilkhan,896981,Besiktas
 Houssine Rahimi,896993,Raja Casablanca
@@ -9710,6 +9910,7 @@ Giacomo Corona,900820,Palermo
 Matteo Vinlöf,901022,Bayern München
 Yoel Lago,901300,Celta
 Hugo Alvarez,901302,Celta
+Jayden Addai,901449,AZ Alkmaar
 Jean-Mattéo Bahoya,901504,Angers
 Luca Marianucci,901929,Empoli
 Jacopo Fazzini,901938,Empoli
@@ -9718,6 +9919,7 @@ Stefan Lekovic,902026,Crvena Zvezda
 Cheikh Faye,903031,Diambars de Saly
 Aïman Maurer,903165,Clermont
 Djibril Soumaré,903542,Sporting Braga
+Luis Balbo Vieira,903632,Fiorentina
 Jahmai Simpson-Pusey,903652,Manchester City
 Nikolas Veratschnig,903839,Wolfsberger AC
 Daniele Ghilardi,904584,Mantova 1911
@@ -9725,8 +9927,10 @@ Gvidas Gineitis,904596,Torino
 Lamine Camara,904907,Génération Foot
 Duccio Degli Innocenti,905299,Empoli
 Franco Mederos,905886,Central Español
+Henrique Teles,905980,Botafogo-SP
 Khaly,906898,1º de Agosto
 Noam Mayoka-Tika,906947,RE Mouscron
+Vinicius Eduardo,907067,Chapecoense
 Riccardo Pagano,907498,Roma
 Joel Voelkerling,907500,Lecce
 Filippo Missori,907501,Roma
@@ -9735,10 +9939,14 @@ Justin Kumi,907537,Sassuolo
 Kevin Miranda,907544,Sassuolo
 Joan González,907595,Lecce
 Luca Raimund,907601,Stuttgart
+Giuseppe Ambrosino,907634,Napoli
+Antonio Vergara,907649,Napoli
 Frank Feller,907678,Heidenheim
 Tommaso Corazza,907682,Bologna
 Federico Accornero,907732,Genoa
+Jacopo Corci,907733,Genoa
 Nicola Pintus,907773,Cagliari
+Riyad Idrissi,907775,Cagliari
 Flavio Paoletti,907787,Sampdoria
 Daniele Montevago,907800,Sampdoria
 Lorenzo Malagrida,907804,Sampdoria
@@ -9764,6 +9972,7 @@ David Preu,908906,Union Berlin
 Aurélien Pelon,910616,Lorient
 Gino Caoki,910639,Lorient
 Yoann Cissé,910644,Lorient
+Rafiu Durosinmi,910654,Box2box FC
 Augustine Boakye,910685,Wolfsberger AC
 Davi Goes,911258,Juventude
 Valentin Carboni,911460,Internazionale
@@ -9784,13 +9993,17 @@ Vasilije Adzic,914108,FK Buducnost
 Hiago Alves,914167,Novo Hamburgo
 Stefan Dzodic,914213,Montpellier
 Kosta Nedeljkovic,914220,Crvena Zvezda
+João Alencar,914308,Santos
 Mohamed Wael,914339,Espérance de Tunis
 Samuele Di Benedetto,914412,Stuttgart
 Laurin Ulrich,914413,Stuttgart
 Dzenan Pejcinovic,914420,Wolfsburg
 Nelson Weiper,914422,Mainz
+Edoardo Motta,914554,Reggiana
 Zanos Savva,914660,Olympiakos Nicosia
 Ben Doak,914751,Celtic
+Lennon Miller,914755,Motherwell
+Rosen Bozhinov,914839,CSKA Sofia
 Andreas Ntoi,914926,Olympiacos
 Can Uzun,914956,FC Nürnberg
 Tiago Cardoso,915050,Borussia M'gladbach
@@ -9823,6 +10036,7 @@ Amar Fatah,922369,AIK
 Fau,923350,Vitória
 Luis Miguel,923355,Vitória
 Álex Padilla,924099,Athletic Bilbao
+Diego Leão,924693,Ponte Preta
 Andrés Gómez,925254,Millonarios
 Brall,925432,CRB
 Pablo Durán,925645,Porriño Industrial CF
@@ -9833,14 +10047,18 @@ Tobías Medina,927767,San Lorenzo
 Nacho Rodríguez,928990,Liverpool-URU
 Javier Llabrés,929274,Mallorca
 Benjamín Domínguez,929843,Gimnasia
+Nils Zätterström,930225,Malmö
+Marlon Santos,930388,Juventude
 Félix Martí,931693,Real Betis
 Artem Smolyakov,931698,Inhulets Petrove
+Rubén Lezcano,931760,Libertad
 Adu Ares,932250,Santutxu FC
 Seydou Fini,933037,Genoa
 Alessandro Circati,933097,Parma
 Leandro Antonetti,933199,Lugo
 Álvaro Aguirre,933369,Rayo Vallecano
 João Henrique,934347,Volta Redonda
+Jardiel,935765,Grêmio
 Luca Jaquez,936017,Luzern
 Peu,936158,Londrina
 Zack Nelson,936829,Luton Town
@@ -9854,6 +10072,7 @@ João Pedro Chermont,941501,Santos
 Souza,941506,Santos
 Kauan Cristtyan,941510,EC São Bernardo
 Vinicius Lira,941516,Santos
+Rafael Gonzaga,941532,Santos
 Tomás Palacios,941715,Talleres
 Guilherme Aquino,941778,Coritiba
 Pedro Morisco,941804,Coritiba
@@ -9869,6 +10088,7 @@ Lian,942667,Grêmio
 Pio,942673,Operário Ferroviário
 Vinícius,943070,Ituano
 Robinho,943111,Volta Redonda
+Bernardo,943199,Juventude
 Weliton,943207,Juventude
 Ruan,943211,Juventude
 Lucas Soares,943226,Francana
@@ -9876,6 +10096,7 @@ Lohann Doucet,943307,Nantes
 Mateo Joseph,943443,Leeds United
 Willian,943753,Botafogo-SP
 Guilherme Gehring,943845,Juventude
+Túlio Eduardo,944130,Íbis
 Luken Beitia,944213,Real Sociedad
 Abdoulaye Keita,944369,Getafe
 Nicolo Cocetta,944706,Udinese
@@ -9891,7 +10112,9 @@ Khalil Fayad,950471,Montpellier
 Remy Rees-Dottin,950585,Bournemouth
 Shim Mheuka,950587,Chelsea
 Caio Santana,950685,Estrela Amadora
+Oumar Ngom,950792,Chamois Niortais
 Amine Salama,951218,Montrouge FC 92
+Tobias Slotsager,951279,Odense BK
 Jonathan Asp Jensen,951283,Bayern München
 Ibrahim Sulemana,951592,Hellas Verona
 Bob Omoregbe,951594,Milan
@@ -9909,6 +10132,7 @@ Nicolás Ferreira,953347,Montevideo Wanderers
 Brian Mansilla,953995,Peñarol
 Hennes Behrens,954087,TSG Hoffenheim
 Mert Komur,954091,FC Augsburg
+Miguel Carvalho,954281,Espanyol
 Simo,954291,Espanyol
 Kassoum Ouattara,954453,Amiens
 Tidiam Gomis,954518,Caen
@@ -9974,6 +10198,7 @@ Mathis Hamdi,956512,Troyes
 Kyliane Dong,956526,Troyes
 Emmanuel Biumla,956603,Bordeaux
 Mathias de Amorim,956604,Bordeaux
+Christ-Owen Kouassi,956773,Laval
 Hugo Boutsingkham,956955,Nantes
 Stredair Appuah,956968,Nantes
 Dehmaine Assoumani,956969,Nantes
@@ -9992,6 +10217,7 @@ Israel Domínguez,960010,Antequera
 Óscar Perea,960085,Atlético Nacional
 Noah Allen,960150,Inter Miami
 Moussa Diakité,960397,Cádiz
+Alan Lescano,961284,Gimnasia
 Mohamed-Amine Bouchenna,961775,Clermont
 Luciano Giménez,962192,Central Norte
 Alphadjo Cissé,962217,Hellas Verona
@@ -10013,28 +10239,42 @@ Alex Murphy,965569,Galway United
 Jérémy Jacquet,965949,Rennes
 Bruno Ogbus,966097,Freiburg
 Clinton,966306,Londrina
+Dachi Lordkipanidze,966316,Cremonese
 Lorran,966406,Flamengo
 Gabriel Mineiro,966416,Azuriz
+Luiz Gustavo,966421,Vasco
+Riquelme Avellar,966425,Vasco
 Fabiano,966451,Botafogo
 Garang Kuol,967084,Central Coast
 Adam Daghim,967290,AGF Aarhus
 Ethan Wheatley,967391,Manchester United
 Aboubacar Ali,967581,Strasbourg
 Ben Hamed Touré,967616,Ajaccio
+Pablo,968082,Internacional
 Ernest Nuamah,968621,Nordsjaelland
 Gabriel Lopes,968944,Red Bull Bragantino
+Keven,969164,Inhumas
 Léo Gama,969268,Vila Nova
 Santiago Mouriño,969329,Racing-URU
 Dieu Michel,969336,Vitória de Guimarães
+Gabriel Justino,969387,Botafogo
+Kayke,969390,Botafogo
+Gustavo Almeida,969495,Ponte Preta
 João Gabriel,969498,Ponte Preta
 Luan Andrey,969562,Vila Nova
 Guilherme,969574,Flamengo
 Yan,970111,Guarani
+Claudinho,970324,Desportivo Brasil
 Davi Gomes,970327,Água Santa
 Pedro Balotelli,970334,Grêmio Novorizontino
 Carlito Thiago,970352,Athletic-MG
+Murilo Rhikman,970618,Cruzeiro
+Rhuan Gabriel,970620,Cruzeiro
 Luighi,970673,Palmeiras
+Riquelme Fillipi,970675,Palmeiras
 Leon Opitz,970992,Werder Bremen
+Arthur Gabriel,971177,Palmeiras
+Rafael Coutinho,971185,Palmeiras
 Valentin Sulzbacher,971401,Red Bull Salzburg
 Yago,971612,Corinthians
 Mario Dominguez,971719,Valencia
@@ -10049,11 +10289,16 @@ Freddy Noguera,972526,Grêmio
 Fernando,973079,Cruzeiro
 Yanis Massolin,973113,Moulins-Yzeure F03
 Kauã Moreira,973208,Ponte Preta
+Cauê,973222,Red Bull Bragantino
 Lucas Dias,973243,Ituano
 Vitor Reis,973416,Palmeiras
 Abakar Sylla,973631,SO Armée
 Alex Amorim,973751,Fortaleza
+Luis Osorio,974342,São Paulo
 Breno,974346,Vila Nova
+Kauan Toledo,974357,Desportivo Brasil
+Allex,974493,Internacional
+Tico,974866,Remo
 Halerrandrio,974981,Goiás
 Kauan,974986,Goiás
 Kenji,975007,Cruzeiro
@@ -10062,9 +10307,12 @@ Fabricio,975057,Criciúma
 Pedro Gonçalves,975319,Paysandu
 Kadu Santos,975321,Remo
 Isac,975401,Red Bull Bragantino
+Lukas Zuccarello,975404,Vasco
 Pedro Lima,975415,Sport
+Adriel,975416,Sport
 Estevão,975614,Palmeiras
 Baltasar Gallego,975644,Racing Club
+Rodrigo Atencio,975809,Independiente
 Nathan Ordaz,976120,Los Angeles FC
 Neto,976850,Brusque
 Gianluca Prestianni,977459,Vélez Sarsfield
@@ -10072,15 +10320,21 @@ Victor Silva,977721,Ituano
 JesÃºs Santiago,977985,Valencia
 Kim Ji-soo,978259,Seongnam FC
 Kauê Dias,978345,Portuguesa
+Renê,978363,Tirol
+André,978426,Corinthians
 Josh Acheampong,978697,Chelsea
 João Marcelo,978782,Tanabi
 Pedro Paranhos,979411,Atlético Goianiense
+Jefinho,979616,Sport
+Mateus Iseppe,979719,Atlético Mineiro
 Erik,979741,CRB
+Wendel Passos,980194,Bahia
 Simone Pafundi,980586,Udinese
 Asher Agbinone,980612,Crystal Palace
 Luka Topalović,980677,Domzale
 Umit Akdag,980683,Alanyaspor
 Primo,980702,Levante
+Fabricio Dias,981070,Desportivo Aliança
 Emmanuel Koum,981211,Auxerre
 Karem Zoabi,981255,Hapoel Katamon
 Juninho,981335,FC Cascavel
@@ -10097,6 +10351,7 @@ Gift Orban,982759,Stabaek
 João Costa,983070,Roma
 Lautaro Di Lollo,983572,Boca Juniors
 Iñaki González,984920,Badajoz
+Daniel Denoon,985024,Zurich
 Josué,985058,Grêmio
 Maykon Jesus,985064,Noroeste
 Anrie Chase,985580,Stuttgart
@@ -10104,15 +10359,21 @@ Ryan Francisco,986884,São Paulo
 Luciano Cosentino,987284,Montevideo Wanderers
 Roan Wilson,987358,Limón FC
 Julien Duranville,987493,Anderlecht
+José Herrera,988103,Argentinos Juniors
 Zé Guilherme,989093,Grêmio
 Jeppe Corfitzen,989650,Lecce
 Gustavo Nunes,991367,Grêmio
 João Botão,991756,Operário Ferroviário
 Giorgio Costantini,991760,River Plate
 Igor Schlemper,992099,Grêmio
+Enzo Vágner,992682,Sport
+Miguel Morais,992852,Ponte Preta
+Fred Lippert,992876,Bahia
+Riccardo Braschi,994114,Fiorentina
 Álvaro Zamora,994116,Saprissa
 Davide Bartesaghi,995751,Milan
 Endika Bujan,996178,Barakaldo
+Jan Ziolkowski,996839,Legia Warszawa
 Mihailo Ivanovic,997368,Sampdoria
 João Araújo,998510,Grêmio
 Coba da Costa,998525,UD Maracena
@@ -10122,17 +10383,21 @@ Yuri,998836,Atlético Goianiense
 Ryan One,998952,Hamilton
 Miguelito,999773,Santos
 Enzo Monteiro,999774,Santos
+Huguinho,1000043,Botafogo
 Ibrahim Salah,1000194,Gent
 Lucas Bergvall,1000389,Brommapojkarna
 Adam Aznou,1001159,Bayern München
 Skelly Alvero,1001166,Sochaux
 Carlos Miguel,1001256,Vila Nova
+Kássio,1001587,Chapecoense
 Diego Mendez,1001613,Rayo Vallecano
 Pablo Muñoz,1001614,Rayo Vallecano
 Kévin Pedro,1002402,Saint-Étienne
 Mathis Amougou,1002404,Saint-Étienne
+João Vitor,1002440,Vasco
 Bernardo Rodrigues,1003031,Operário Ferroviário
 Christian Gray,1003465,Waitakere United
+Christian Ordonez,1003649,Vélez Sarsfield
 Pablinho,1003678,Novo Esporte Ipatinga
 Matthew Ellis,1003922,Auckland City
 Elias Mokwana,1003972,Platinum City Rovers
@@ -10149,8 +10414,11 @@ Gorka Rivera,1006303,Getafe
 Álex Revuelta,1006304,Guadalajara
 Alejandro Alfaro,1006306,Elche
 Kauã Moraes,1006490,Athletico Paranaense
+Ramon Rique,1006503,Vasco
 Semeu Commey,1006965,Trofense
 Gustavo Daniel,1007087,ABC
+Jefinho,1007218,Grêmio
+Riquelme,1007220,Grêmio
 Leon Chiwome,1007862,Wolverhampton
 Panos Katseris,1007864,Nocerina
 Caleb Kporha,1008069,Crystal Palace
@@ -10163,6 +10431,7 @@ Sekouna Camara,1009129,Sochaux
 Thierno Barry,1009252,Sochaux
 Khalil Guenichi,1009374,Espérance de Tunis
 Bastien Meupiyou,1009403,Nantes
+Gaël Lafont,1009511,Marseille
 Saïmon Bouabré,1009519,Monaco
 Pascal Klemens,1009862,Hertha Berlin
 Ibrahim Maza,1009867,Hertha Berlin
@@ -10192,12 +10461,15 @@ Adrián Niño,1014268,Atlético Madrid
 Abdellah Raihani,1014269,Atlético Madrid
 Alieu Njie,1014293,Forssa BK
 Tommaso Martinelli,1014315,Fiorentina
+Dominic Vavassori,1014335,Atalanta
 Thales,1014585,Criciúma
+Francesco Folino,1014967,Pianese
 Midana Cassamá,1015104,Bissau e Benfica
 Sebastian Otoa,1015340,Aalborg BK
 Joshua King,1015398,Fulham
 Manuel Keliano,1015582,1º de Agosto
 François Mughe,1016174,Marseille
+Olaf Gorter,1016181,Ajax
 Bazoumana Touré,1016189,ASEC Mimosas
 Marco Palestra,1016515,Atalanta
 Ismael Konate,1016528,Empoli
@@ -10206,23 +10478,40 @@ Pietro Comuzzo,1016573,Fiorentina
 Chema Andrés,1016707,Real Madrid
 Luca Meirelles,1017052,Santos
 Raed Bouchniba,1017398,Espérance de Tunis
+Nesta Elphege,1017865,Tours
 Deniz Gül,1018274,Hammarby
 Chido Obi,1018890,Manchester United
 Bilal Mazhar,1019319,Panathinaikos
 Arthur Dias,1019850,Athletico Paranaense
+Bruninho,1021310,Porto-PE
 Joaquín Panichelli,1021345,Alavés
 Daniel Requena,1021482,Villarreal
 Joachim Kayi Sanda,1021981,Valenciennes
+Riquelme Felipe,1022179,Fluminense
+Kauan Alemão,1022247,Grêmio Novorizontino
 Alexandre Sola,1023364,CD Sobrado
 Senny Mayulu,1023411,PSG
+Erick Belé,1023430,Palmeiras
+Heittor Vinicius,1023439,Palmeiras
+Daniel Mikolajewski,1024254,Parma
+João Ananias,1024650,Santos
 Marko Gudzulic,1025040,FK Zemun
+Vitão,1025170,Atlético Mineiro
 Marc Guiu,1025581,Barcelona
+Felipe Morais,1025668,Cruzeiro
+Alisson,1025734,Internacional
+Kauã Prates,1025832,Cruzeiro
 Leonardo Mendicino,1026031,Atalanta
+Matteo Cocchi,1026032,Internazionale
+Cauã Soares,1026356,Atlético Mineiro
 Enzo Mongo,1027919,Nantes
 Harry Howell,1028195,Brighton & Hove Albion
 David Odogu,1028604,Wolfsburg
 João Almeida,1028765,Coritiba
+Tissi,1028777,Coritiba
+Rayan Lelis,1030126,Cruzeiro
 Ilhan Fakili,1030429,Clermont
+Alessandro Romano,1030833,Roma
 Bruno,1031469,Vasco
 Almugera Kabar,1032587,Borussia Dortmund
 Jarzinho Malanga,1032591,Stuttgart
@@ -10240,19 +10529,43 @@ Ike Orazi,1035816,Stade de Reims
 Eli Junior Kroupi,1036388,Lorient
 Fer López,1037131,Celta
 Javi Rodríguez,1037132,Celta
+Ioan Vermesan,1037476,Ripensia Timisoara
 Jaydee Canvot,1037551,Toulouse
+Guilherme Luiz,1038447,Boston City Brasil
 Francesco Camarda,1038729,Milan
+Zachary Athekame,1039014,Neuchâteu Xamax
 Kevin Rodríguez,1039246,Imbabura FC
 Ayyoub Bouaddi,1039504,Lille
+Adrian Przyborek,1040918,Pogon Szczecin
 Riquelme,1041075,Red Bull Bragantino
 Tevis,1041103,Cruzeiro
+Gui Negão,1042053,Corinthians
+Dieguinho,1042197,Corinthians
 Mateus Xavier,1042221,Santos
+Pradella,1042234,Santos
+Robson Junior,1042243,Santos
 João Caixeta,1042286,Vila Nova
 Mauro Bravo,1044543,Londrina
+Caio Suassuna,1045938,Bahia
 Kouakou Gadou,1046206,Red Bull Salzburg
 Gabriel Carvalho,1046479,Internacional
+Janderson,1046507,Fluminense-PI
 Isaque,1047578,Fluminense
+Wesley Natã,1047604,Fluminense
+Gabriel Mec,1047621,Grêmio
+Gabriel Menegon,1047622,Grêmio
+Geovanne,1047623,Palmeiras
+Luis Eduardo,1047626,Grêmio
+Roger Dias,1047631,Grêmio
+Vitor Ramon,1047635,Grêmio
+Tiaguinho,1047636,Grêmio
+Luis Pacheco,1047644,Palmeiras
+Bruninho,1047649,Athletico Paranaense
 Paul Villero,1047727,Ovetense FC
+Kauã Pascini,1047745,Atlético Mineiro
+Nadson,1047757,Santos
+Joshua,1047822,Flamengo
+Douglas Telles,1047823,Flamengo
 Ayden Heaven,1048202,Arsenal
 Luis Henrique,1048805,Cuiabá
 Andrés García,1049037,Levante
@@ -10266,11 +10579,17 @@ Patrick Ouotro,1054757,LYS FC
 Lillian Rao-Lisoa,1054832,Angers
 Martín Tejón,1054845,Valencia
 Erick Carballo,1054903,Monterrey
+Victor Gabriel,1055052,Palmeiras
 Louis Leroux,1056165,Nantes
 Keyliane Abdallah,1056190,Marseille
+João Bezerra,1056240,Internacional
+Iván Román,1057304,Palestino
 Marlon Maranhão,1059231,Taguatinga
 Antal Yaakobishvili,1059266,Girona
 Ebenezer Akinsanmiro,1060113,Internazionale
+Kauê Furquim,1060150,Bahia
+Luiz Felipe,1060557,Internacional
+Iago Machado,1060560,Corinthians
 Soumaïla Diabaté,1062154,Red Bull Salzburg
 Pancho Petrasso,1062219,Independiente Rivadavia
 Johan Manzambi,1062233,Freiburg
@@ -10281,9 +10600,15 @@ Cheick Oumar Konaté,1068599,Guidars FC
 Afonso Assis,1069591,Moreirense
 Dani Díaz,1074004,Real Sociedad
 Jon Martín,1074021,Real Sociedad
+Othniël Raterink,1074575,De Graafschap
 Iarley Brito,1078241,Paysandu
+Lucas Vieira,1092014,Flamengo
 João Victor,1092016,Flamengo
+Pablo,1092020,Flamengo
+João Camargo,1092025,Flamengo
 Marllon,1092034,Athletic-MG
+Johnny Góes,1092094,Flamengo
+Marquinhos,1093303,Botafogo
 Kauê,1094008,Operário-MT
 Junior Ajayi,1116089,Hellas Verona
 Sadibou Sané,1117551,Génération Foot
@@ -10291,52 +10616,80 @@ Ibou Sané,1117558,Génération Foot
 Onuche Ogbelu,1117702,Nasarawa United
 Adama Bojang,1118930,Steve Biko
 Kingstone Mutandwa,1118978,Atletico Lusaka FC
+Gutte,1123517,Atlético Mineiro
 Benja Cremaschi,1132714,Inter Miami
 Harrison Armstrong,1133208,Everton
 Alejandro Gomes,1133667,Lyon
 Moïse Bombito,1134300,Colorado Rapids
+Lucas Emanuel,1139954,Botafogo
 Isack Gabriel,1140087,Grêmio Novorizontino
 Max,1148720,Sampaio Correa-RJ
 Jonah Kusi-Asare,1165778,AIK
 Seo Myeong-kwan,1166836,Bucheon 1995
+Edenilson,1168281,Vitória
 Shio Fukuda,1169339,Borussia M'gladbach
+Rafinha,1169621,Sport
+Wanderson Jr,1170682,Flamengo
 Mattia Liberali,1171590,Milan
+André Lucas,1171668,Palmeiras
+Riquelme,1171901,Sport
 Danilo Cunha,1172758,Goiás
+Juan Arizala,1173051,Independiente Medellín
 Noahkai Banks,1173217,FC Augsburg
 Maat Caprini,1174475,Fiorentina
 Pedro Manoel,1175981,Boston City Brasil
+Cheveyo Mul,1176198,ADO Den Haag
+Victor Hugo,1177597,Sport
+Andrey Fernandes,1177626,Vasco
 Abdellah Baallal,1178229,Clermont
+Keny Arroyo,1178623,Independiente del Valle
 Franco Mastantuono,1178840,River Plate
 Claudio Echeverri,1178849,River Plate
+Jordan Barrera,1178880,Junior Barranquilla
+Jhoan Hernández,1178895,Millonarios
 Thiago Helguera,1178918,Nacional
 Iba Ly,1179110,Inter de Limeira
 Alberto Basso,1179150,Cremonese
 Tommaso Rubino,1179672,Fiorentina
+Bernardo Zortea,1179788,Grêmio
 Malcolm Jeng,1179869,Sirius
 Omar El Hilali,1180279,Espanyol
 Darryl Bakola,1180553,Marseille
 Nathan Cruz,1181549,Cuiabá
+Júlio,1182045,Ponte Preta
 Murilo Camara,1182098,Rio Branco-SP
 Samu Omorodion,1182294,Granada
 Théo Trinker,1183006,Nice
 Tallyson Carlos,1183330,Goiás
 Yuri Leles,1183446,Red Bull Bragantino
 João Vitor,1183675,Corinthians
+Ryan Augusto,1183688,Red Bull Bragantino
+Djhordney,1183767,São Paulo
+Lucas Taverna,1184022,Coritiba
 Diego Anjos,1185240,Água Santa
 José de la Rosa,1185874,Cádiz
 Babatunde Akinsola,1185947,Valladolid
 Olabade Aluko,1186925,Leicester City
+Wendell Santos,1187153,Vitória
 Ogundana Shola,1187631,Flamengo
 Rodrigo,1188313,Chapecoense
+Pedrinho,1188650,Ponte Preta
+Pedro Gabriel,1188704,Grêmio
 Christos Papadopoulos,1188995,Genoa
 Lior Kasa,1189726,Hapoel Katamon
+Romulo Elisio,1189857,Ponte Preta
 Ruan Pablo,1190794,Bahia
+Agustín Albarracín,1191380,Montevideo Wanderers
+Gustavo Inácio,1191505,Cruzeiro
+David Martins,1191506,Bahia
 Andres Sfait,1191632,Salernitana
 Marcos Peña,1193103,Almería
 Alberto Manzoni,1193371,Atalanta
+Massimo Pessina,1193663,Bologna
 Georgi Minoungou,1196452,MFK Vyskov
 Choi Seok-Hyun,1198542,Ulsan Hyundai
 Ali Jasim,1198549,Al-Karkh
+Francesco Coppola,1201045,Vis Pesaro
 Bahereba Guirassy,1201223,Nantes
 Lorenzo Tosto,1201246,Empoli
 Maroan Sannadi,1203439,CD Ariznabarra
@@ -10355,7 +10708,9 @@ Luc Zogbe,1217916,LYS FC
 Abdraman Konaté,1217922,Espérance de Tunis
 Aaron Anselmino,1219391,Boca Juniors
 Assane Diao,1227451,Real Betis
+Kaio Ganga,1227594,Ponte Preta
 Kayke Santos,1231554,Athletico Paranaense
+Eivind Helland,1232205,Brann
 Elías Montiel,1232234,Pachuca
 Lucas Rodrigues,1232756,Goiás
 Matías Moreno,1233114,Belgrano
@@ -10363,6 +10718,10 @@ Tomás Pérez,1233384,Newell's Old Boys
 Alexei Domínguez,1233648,Pachuca
 Iker Fimbres,1235065,Monterrey
 Sidoine Fogning,1235203,YOSA
+Raykkonen,1235866,Internacional
+Leonel Pérez,1236344,Huracán
+Jorge Rivaldo,1237444,Fortaleza FC
+Mariano Troilo,1237573,Belgrano
 Issiaga Camara,1237593,Nice
 Sergio Rodelas,1238014,Granada
 Saad El Haddad,1238325,Venezia
@@ -10384,18 +10743,24 @@ David Otorbi,1243865,Valencia
 Jake Evans,1244323,Leicester City
 Pau Navarro,1244953,Villarreal
 Sergio Palacios,1245226,Once Caldas
+Idrissa Gueye,1246229,Génération Foot
 Abdoul Traore,1246254,Binga FC
 Robinio Vaz,1246638,Sochaux
 João Miguel,1246870,Barra-SC
+Niccolò Fortini,1247263,Fiorentina
+Mattia Mosconi,1247271,Internazionale
 Tommaso Gabellini,1247315,Torino
 Marc Bernal,1247775,Barcelona
 Chrisantus Uche,1248319,Moralo
 Jeremy Jorge,1248335,RSC Internacional FC
+Eddy Kouadio,1248446,Fiorentina
 Prosper Peter,1249130,Angers
 Mahamadou Nagida,1249234,Rennes
 Iago Parente,1249477,Valladolid
 Pape Diong,1249621,Strasbourg
+Neyser Villareal,1249833,Millonarios
 Mohamed Meïté,1250012,Rennes
+Mamedi Doucouré,1250334,Genoa
 Wilfried Ndollo,1250478,Montpellier
 Amidou Doumbouya,1250495,Sochaux
 Djylian N´Guessan,1250562,Saint-Étienne
@@ -10406,7 +10771,10 @@ Adrián Arnu,1252196,Valladolid
 Jastin,1252777,Girona
 Daniel Yañez,1253599,Real Madrid
 Kyllian Antonio,1253659,Lens
+Yago,1253956,Internacional
 Rafel Bauzà,1254015,Espanyol
+Lucas Emanuel,1254204,Ponte Preta
+Matheus Henrique,1254208,Ponte Preta
 Iker Córdoba,1255323,Valencia
 Federico Cassa,1257905,Atalanta
 Paco Sanz,1258796,Almería
@@ -10420,60 +10788,89 @@ Ibrahima Ba,1271517,AJEL de Rufisque
 Mohamed Bamba,1273786,AFE
 Ismael Bekhoucha,1273891,San Sebastián Reyes
 Ibrahim Mbaye,1275148,PSG
+João Victor,1278851,Internacional
 Sergiu Perciun,1280145,Torino
 Juma Bah,1283322,Freetown City
 Jamerson,1286594,Torres Brasil
+Dell,1287278,Bahia
+Gean,1288256,Vitória
 Plamedi Nsingi,1291434,AS Audincourt
 Ange Tia,1293257,Stade de Reims
 Justin Bourgault,1293357,Stade Briochin
 Hamidou Makalou,1294086,Guidars FC
 Rachad Fettal,1295176,Almería
 Raimundo,1297503,Vila Nova
+Gabriel Veneno,1297577,Atlético Mineiro
+Joi Nuredini,1299196,Genoa
+Kauan Cunha,1317064,Grêmio Anápolis
 Jeff Ekhator,1320931,Genoa
 Roger Hinojo,1323487,Espanyol
 Juliano,1330622,Red Bull Bragantino
 Alejandro Villarreal,1332139,Santos
+Yael Trepy,1332489,Cagliari
 Lorenzo Venturino,1337860,Genoa
 Steven Nufour,1357326,Ceará
 Gabriel Queiroz,1357607,Athletic-MG
 Yassin Tallal,1361217,Getafe
 Gerardo Fusco,1361687,Salernitana
+Simone Tessadri,1361790,Cremonese
 Giovanni Leoni,1363614,Padova
+Alessandro Cardinali,1363689,Parma
 Kauã Hinkel,1368334,Paysandu
+Níkolas Francisco,1372015,Ponte Preta
 Felipe Pasadore,1376374,Tiro Federal
 Honest Ahanor,1376464,Genoa
 Pape Sissoko,1390724,AFE
+Diego Tarzia,1393654,Independiente
 Nuha Jatta,1393717,RB Leipzig
 Álvaro Montoro,1393793,Vélez Sarsfield
+Filippo Carbone,1394686,Genoa
 Victor Orakpo,1395256,Nice
 Mateus Mané,1399157,Wolverhampton
 Borja Vazquez,1399779,Cádiz
 Yassir Zabiri,1410617,Union Touarga
 Serigne Diop,1411884,Brest
 Gabin Capuano,1429686,Olympique Valence
+Zé Lucas,1486040,Sport
+Román Gómez,1521103,Estudiantes
+Matías Pérez,1522122,Curicó Unido
+Juan Rodríguez,1523444,Peñarol
 Jeremy Monga,1523582,Leicester City
+Tommaso Macchioni,1524051,Sassuolo
 Gabriel Cardozo,1532058,Operário Ferroviário
+Matteo Lavelli,1533162,Internazionale
 Thomas Campaniello,1533725,Empoli
 Axel Tape,1539654,PSG
 Nicolas Tedesco,1539699,Avaí
 Josmar,1539702,Avaí
+João Scatolin,1539903,Juventude
 Ivan MBahia,1543045,Clermont
 Edmund Baidoo,1544008,Sogndal
+Samuel Pierri,1546975,Santos
+Jhuan Nunes,1547064,Red Bull Bragantino
 Alberto Risco,1550370,Getafe
+Christian Frangella,1552691,Sassuolo
 Kalani Kossa-Rienzi,1632996,Seattle Sounders
 Rudy Matondo,1634293,Auxerre
 Jan Salas,1656106,Mallorca
 Carlos Guirao,1699209,Leganés
+Anderson Pato,1735916,Galícia
+Sascha Britschgi,1737193,Luzern
 Matheus Capixaba,1808844,Paysandu
 Diego Martín,1808975,Las Palmas
+Breno Moraes,1809709,Red Bull Bragantino
+Davi Fernandes,1810861,Santos
 Abdoulie Ceesay,1812293,Real de Banjul
 Arthur Monteiro,1813582,Paysandu
 Viggo Gebel,1816905,RB Leipzig
 Faik Sakar,1816906,RB Leipzig
 Marc Domenech,1817754,Mallorca
+Abdoulaye Camara,1820738,Udinese
 Aboubacar Bassinga,1820975,Las Palmas
 Valentín Pezzolesi,1820976,Las Palmas
 Lennart Karl,1821083,Bayern München
+Antonio Arena,1824372,Pescara
+Benjamin Arhin,1837241,Internacional
 Kacper Koscierski,1862735,Bochum
 Kutlwano Letlhaku,1879009,Mamelodi Sundowns
 Álvaro García,1920465,Sevilla
@@ -10482,133 +10879,36 @@ Noham Kamara,1936376,PSG
 Min-su Kim,1936567,Girona
 Jerson Lagos,1938155,Melville United
 Nathan Garrow,1938157,Manukau City
+Joseph Liteta,1948475,Cagliari
 Papa Ba,2390829,Keur Madior FC
 Baltasar Barcia,2431940,Rentistas
+Joaquín Freitas,2445462,Acassuso
+Louis Buffon,2456384,Pisa
 Sergio Garcia,2469773,Las Palmas
 Alessio Cacciamani,2471708,Torino
+Branimir Mlacic,2480887,Hajduk Split
 Bernard Nguene,2493995,Nice
+Weimar Palacios,2501772,Red Bull Bragantino
 Eloge Gueu,2503321,Stade de Reims
 Ibrahim Alani,2505557,Valladolid
+Paul Mendy,2515398,AS Bambey
 Selemani Mwalimu,2524965,WAC
 Yan Diomande,2529251,AS Frenzi
 Dylan Connolly,2529372,Lucan United
 Amadu Niang,2529456,Sonacos Djourbel
+Felipe Rodrigues,2538779,São Bernardo
+David Alves,2538781,Coritiba
+Mamady Cissé,2630052,Atlético Mineiro
 Wendel,2655241,Amazonas FC
 Arturo Cosano,2695880,Las Palmas
 José Carlos González,2696073,Las Palmas
 Joshua Udoh,2737295,Al Ain
-Hanner Rojas,2750433,Amazonas FC
-Santiago Ramos,733142,Barcelona
-Christian Rivera,502456,Deportivo Cali
-Gastón Ávila,782825,Boca Juniors
-Zé Lucas,1486040,Sport
-Johan Carbonero,625129,Once Caldas
-Emerson Batalla,772712,América de Cali
-Matheus Pereira,383550,Corinthians
-Cristian Olivera,708051,Rentistas
-Aitor Cantalapiedra,423465,Barcelona
-Luciano Acosta,395454,Boca Juniors
-Chico da Costa,441069,Inter de Lages
-Erick Noriega,784206,Shimizu S-Pulse
-Francis Amuzu,503014,Anderlecht
-Gonzalo Tapia,610126,Universidad Católica
-Adonis Frías,649185,Defensa y Justicia
-Carlos Cuesta,452844,Atlético Nacional
-José Herrera,988103,Argentinos Juniors
-Gustavo Mancha,874375,Fortaleza
-Sérgio Oliveira,74743,FC Porto
-João Silva,433867,Sporting
-Gui Negão,1042053,Corinthians
-Alan Rodríguez,556079,Defensor Sporting
-Adam Bareiro,523301,Olimpia
-Jorge Carrascal,452847,Millonarios
-Jefté,736939,APOEL
-Iván Román,1057304,Palestino
-Daniel Giraldo,195145,Deportivo Cali
-Lucca Prior,790287,Fortaleza
-Keny Arroyo,1178623,Independiente del Valle
-Renzo López,398255,Rentistas
-Maik,764931,São Paulo
-Alan Benítez,421228,Libertad
-Felipe Longo,829356,Corinthians
-Rodrigo Atencio,975809,Independiente
-Dieguinho,1042197,Corinthians
-Alexis Duarte,556048,Cerro Porteño
-Riquelme,1007220,Grêmio
-Helton Leite,168622,JMalucelli
-Kauã Prates,1025832,Cruzeiro
-Robson Junior,1042243,Santos
-Léo Aragão,691449,Red Bull Bragantino
-Gustavo Caballero,729670,Deportivo Capiatá
-Lucca,768903,São Paulo
-André,978426,Corinthians
-Jordan Barrera,1178880,Junior Barranquilla
-Luiz Gustavo,966421,Vasco
-Benjamín Garré,517569,Manchester City
-Ignacio Ramírez,500156,Liverpool-URU
-Pol Fernández,138358,Boca Juniors
-Young,680183,São Paulo
-Patrick Silva,718974,Atlético Mineiro
-Loide Augusto,703296,Sporting
-Yeison Guzmán,556419,Envigado
-Davi Schuindt,719074,Fluminense
-Julio Fidelis,871208,Fluminense
 Kadir Barría,2750408,Botafogo
-Santiago Moreno,709011,América de Cali
-Adriel,975416,Sport
-Guilherme Luiz,1038447,Boston City Brasil
-Romarinho,125355,Rio Branco-SP
-Raykkonen,1235866,Internacional
-Paulo Roberto,829513,Vitória
-Riquelme Felipe,1022179,Fluminense
-Iago Teodoro,889423,Flamengo
-Fred Lippert,992876,Bahia
-Kauê,790126,Corinthians
-Dyogo Alves,718178,Flamengo
-Johnny Góes,1092094,Flamengo
-Douglas Telles,1047823,Flamengo
-Felipe Cardoso,570125,Santa Cruz
-Larson,889693,Palmeiras
-Yago,1253956,Internacional
-Bruninho,1021310,Porto-PE
-Pablo,1092020,Flamengo
-Wendell Santos,1187153,Vitória
-Rayan Lelis,1030126,Cruzeiro
-Joaquín Lavega,868582,River Plate-URU
-Victor Hugo,1177597,Sport
-Ryan Guilherme,791201,Boavista-RJ
-Rubén Lezcano,931760,Libertad
-Viery,865344,Grêmio
-Nicolas,768895,São Paulo
-Rafinha,1169621,Sport
-Bernardo,943199,Juventude
-Cauê,973222,Red Bull Bragantino
-Jardiel,935765,Grêmio
-Kike Saverio,593588,Barcelona
-Kayke,969390,Botafogo
-Joshua,1047822,Flamengo
-Alisson,1025734,Internacional
-Riquelme Fillipi,970675,Palmeiras
-João Scatolin,1539903,Juventude
-Pedro Ferreira,768915,São Paulo
-Huguinho,1000043,Botafogo
-Emerson Galego,674293,1° de Maio
-Paulinho,764935,São Paulo
-Wanderson Jr,1170682,Flamengo
-Lucas Vieira,1092014,Flamengo
-Jefinho,979616,Sport
-Erick Belé,1023430,Palmeiras
-Lukas Zuccarello,975404,Vasco
-Rúben Rodrigues,654413,Wilhelmina '08
-Riquelme,1171901,Sport
-Pablo,968082,Internacional
-João Camargo,1092025,Flamengo
-Luis Pacheco,1047644,Palmeiras
-Léo Jacó,720750,Nova Iguaçu
-Marlon Santos,930388,Juventude
-Murilo Rhikman,970618,Cruzeiro
-Kauan Toledo,974357,Desportivo Brasil
-Kauê Furquim,1060150,Bahia
-Mateus Iseppe,979719,Atlético Mineiro
-Marquinhos,1093303,Botafogo
-Janderson,1046507,Fluminense-PI
+Hanner Rojas,2750433,Amazonas FC
+Fallou Cham,2754623,Scafatese
+Wedtoin Ouedraogo,2811195,Virtus Francavilla
+Brando Bettazzi,2816656,Pisa
+Andréa Le Borgne,2817426,Como
+Koné Mohamed,3494250,Palmeiras
+Andrés González,3498867,Amazônia Independente
+Miguel Bilong,3562208,APEJES Mfou
