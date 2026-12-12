@@ -597,7 +597,7 @@ with tab_campeonatos:
                             df_r = df_r.reset_index(drop=True)
 
                             st.dataframe(
-                                df_r.style.applymap(highlight_variation, subset=["Δ Posição"]),
+                                df_r.style.map(highlight_variation, subset=["Δ Posição"]),
                                 use_container_width=True
                             )
 
