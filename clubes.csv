@@ -40,6 +40,7 @@ Admira Wacker,Áustria
 ADO Den Haag,Holanda
 AEK,Grécia
 AFE,Mali
+Africa Sports,Costa do Marfim
 AGF Aarhus,Dinamarca
 AGOVV Apeldoorn,Holanda
 Agropecuario,Argentina
@@ -57,6 +58,7 @@ Ajax Cape Town,África do Sul
 AJEL de Rufisque,Senegal
 Akademiya Tolyatti,Rússia
 Al Adalah,Arábia Saudita
+Al Ahli Amman,Jordânia
 Al Ain,Emirados Árabes Unidos
 Al Fateh,Arábia Saudita
 Al Hussein,Jordânia
@@ -68,6 +70,7 @@ Al-Ahli Jeddah,Arábia Saudita
 Al-Ahly,Egito
 Al-Arabi Irbid,Jordânia
 Al-Arabi SC,Catar
+Al-Baqa'a,Jordânia
 Al-Duhail,Catar
 Al-Ettifaq,Arábia Saudita
 Al-Faisaly,Jordânia
@@ -80,11 +83,14 @@ Al-Ittihad Jeddah,Arábia Saudita
 Al-Karkh,Iraque
 Al-Khaleej,Arábia Saudita
 Al-Masri,Egito
+Al-Minaa,Iraque
 Al-Naft,Iraque
 Al-Qadisiyah,Arábia Saudita
+Al-Quwa Al-Jawiya,Iraque
 Al-Ramtha,Jordânia
 Al-Rayyan,Catar
 Al-Sadd,Catar
+Al-Sailiya,Catar
 Al-Shabab,Arábia Saudita
 Al-Shorta Bagdad,Iraque
 Al-Talaba,Iraque
@@ -122,6 +128,7 @@ Amadense,Brasil
 Amarante FC,Portugal
 Amazonas FC,Brasil
 Amazônia Independente,Brasil
+AmaZulu,África do Sul
 América,México
 América de Cali,Colômbia
 América Mineiro,Brasil
@@ -193,6 +200,7 @@ AS Real Bamako,Mali
 AS Saint-Priest,França
 AS Trencin,Eslováquia
 AS Valence,França
+AS Vita Club,República Democrática do Congo
 ASA,Brasil
 ASA-ANG,Angola
 Asane,Noruega
@@ -248,6 +256,7 @@ Atlético Tucumán,Argentina
 Atlético-BA,Brasil
 Atromitos,Grécia
 Atvidabergs FF,Suécia
+Atyrá,Paraguai
 Aubagne FC,França
 Aucas,Equador
 Auckland City,Nova Zelândia
@@ -309,6 +318,7 @@ Batatais,Brasil
 Batuque,Cabo Verde
 Bayer Leverküsen,Alemanha
 Bayern München,Alemanha
+Bechem Utd,Gana
 Beerschot AC,Bélgica
 Beira-Mar,Portugal
 Beitar Jerusalem,Israel
@@ -539,6 +549,7 @@ Chesterfield,Inglaterra
 Chicago Fire,Estados Unidos
 Chicken Inn,Zimbábue
 Chievo,Itália
+Chigatoy,Uzbequistão
 Chivas,México
 Chivas-USA,Estados Unidos
 Chojniczanka Chojnice,Polônia
@@ -626,6 +637,7 @@ Curicó Unido,Chile
 Currais Novos-RN,Brasil
 Daegu,Coréia do Sul
 Daejeon Hana Citizen,Coréia do Sul
+Daejeon Korail,Coréia do Sul
 Dagenham & Redbridge,Inglaterra
 Dakar Sacré-Coeur,Senegal
 Dalian Pro,China
@@ -700,6 +712,7 @@ Duque de Caxias,Brasil
 Dynamo Dresden,Alemanha
 Dynamo Kyiv,Ucrânia
 Dynamo Moskva,Rússia
+Dynamo Samarqand,Uzbequistão
 EC Resende,Brasil
 EC São Bernardo,Brasil
 EC Tupy-ES,Brasil
@@ -738,6 +751,7 @@ Ericeirense,Portugal
 ES Fréjus,França
 ES Sétif,Argélia
 Esbjerg fB,Dinamarca
+Eskilstuna City,Suécia
 Espanyol,Espanha
 Esperança de Lagos,Portugal
 Espérance de Tunis,Tunísia
@@ -830,6 +844,7 @@ FC Nürnberg,Alemanha
 FC OSA,Costa do Marfim
 FC Porto,Portugal
 FC Roriz,Portugal
+FC Rupel-Boom,Bélgica
 FC Seoul,Coréia do Sul
 FC Thalwil,Suíça
 FC Tokyo,Japão
@@ -845,6 +860,7 @@ FC VSS Kosice,Eslováquia
 FC Vushtrria,Kosovo
 FC Wil 1900,Suíça
 FCA 04 Darmstadt,Alemanha
+FCM Aubervilliers,França
 Feirense,Portugal
 Fello Star,Guiné
 Fenerbahçe,Turquia
@@ -944,6 +960,7 @@ Garibaldi,Brasil
 Gazl Domyat,Egito
 GD Chaves,Portugal
 GD Ribeirão,Portugal
+GDR Celtic da Praia,Cabo Verde
 Gençlerbirligi,Turquia
 General Caballero SC,Paraguai
 Génération Foot,Senegal
@@ -1132,6 +1149,7 @@ Ipiranga-RS,Brasil
 Iporá,Brasil
 Ipswich Town,Inglaterra
 Iranduba,Brasil
+Iranjavan FC,Irã
 Iraty,Brasil
 Ismaily,Egito
 Isola Siri,Itália
@@ -1283,6 +1301,7 @@ Lleida,Espanha
 Lokeren,Bélgica
 Lokomotiv,Rússia
 Lokomotiv Plovdiv,Bulgária
+Lokomotiv Tashkent,Uzbequistão
 Lommel SK,Bélgica
 Londrina,Brasil
 Longford,Irlanda
@@ -1333,6 +1352,7 @@ Mamoré,Brasil
 Manchester City,Inglaterra
 Manchester United,Inglaterra
 Mangaratibense,Brasil
+Mansheyat,Jordânia
 Manta FC,Equador
 Manthiqueira,Brasil
 Mantova 1911,Itália
@@ -1396,6 +1416,7 @@ Mito Hollyhock,Japão
 Mixto,Brasil
 MK Dons,Inglaterra
 Modena,Itália
+Moghavernat Tehran,Irã
 Mogi Mirim,Brasil
 Moimenta da Beira,Portugal
 Molde,Noruega
@@ -1448,6 +1469,7 @@ Nask Nasice,Croácia
 Nassaji Mazandaran,Irã
 Nàstic,Espanha
 Náutico,Brasil
+Navbahor Namangan,Uzbequistão
 Nchanga Rangers,Zâmbia
 ND Gorica,Eslovênia
 NEC,Holanda
@@ -1460,6 +1482,7 @@ New York City,Estados Unidos
 New York Cosmos,Estados Unidos
 New York Red Bulls,Estados Unidos
 Newcastle,Inglaterra
+Newcastle Jets,Austrália
 Newell's Old Boys,Argentina
 NGB Niary Tally,Senegal
 Nice,França
@@ -1482,9 +1505,11 @@ NK Siroki Brijeg,Bósnia
 NK Zadar,Croácia
 NK Zagreb,Croácia
 Nocerina,Itália
+Nogoom FC,Egito
 Noisy-le-Sec,França
 Nordsjaelland,Dinamarca
 Noroeste,Brasil
+North Wellington,Nova Zelândia
 Northampton Town,Inglaterra
 Northern Spirit,Austrália
 Norwich City,Inglaterra
@@ -1525,6 +1550,7 @@ Oliveira do Bairro,Portugal
 Olmedo,Equador
 Olympiacos,Grécia
 Olympiakos Nicosia,Chipre
+Olympic Tashkent,Uzbequistão
 Olympique Alès,França
 Olympique de Béja,Tunísia
 Olympique du Marin,Martinica
@@ -1747,6 +1773,7 @@ Recreativo Libolo,Angola
 Red Bull Bragantino,Brasil
 Red Bull Brasil,Brasil
 Red Bull Salzburg,Áustria
+Redlands United,Austrália
 Reggiana,Itália
 Reggina,Itália
 Reggio Audace,Itália
@@ -1828,6 +1855,7 @@ San Sebastián Reyes,Espanha
 San Telmo,Argentina
 San-Pedró,Costa do Marfim
 Sanat Naft,Irã
+Sandefjord,Noruega
 Sandnes Ulf,Noruega
 Sanfrecce Hiroshima,Japão
 Sang Ahan Bafq,Irã
@@ -1991,6 +2019,7 @@ Sporting Gagnoa,Costa do Marfim
 Sporting Gijón,Espanha
 Sporting Kansas City,Estados Unidos
 Sportivo Luqueño,Paraguai
+SpVgg Erkenschwick,Alemanha
 SpVgg Unterhaching,Alemanha
 SR Colmar,França
 SR Donaufeld,Áustria
@@ -2030,6 +2059,7 @@ Stuttgarter Kickers,Alemanha
 Sud América,Uruguai
 SüdTirol,Itália
 Sumaré,Brasil
+Sundbybergs,Suécia
 Sunderland,Inglaterra
 Sunshine Stars,Nigéria
 Supersport United,África do Sul
@@ -2041,6 +2071,7 @@ Suwon FC,Coréia do Sul
 SV Auersmacher,Alemanha
 SV Eintracht Trier 05,Alemanha
 SV Grodig,Áustria
+SV Lafnitz,Áustria
 SV Lippstadt 08,Alemanha
 SV Mattersburg,Áustria
 SV Ried,Áustria
@@ -2050,6 +2081,7 @@ SV Waldhof Mannheim 07,Alemanha
 SV Wilhelmshaven,Alemanha
 Swansea City,País de Gales
 Swift Hesperange,Luxemburgo
+Swope Rangers,Estados Unidos
 Sydney United,Austrália
 Sylvia,Suécia
 Taboão da Serra,Brasil
@@ -2131,6 +2163,7 @@ Tromso,Noruega
 Troyes,França
 Trujillanos,Venezuela
 Truro City,Inglaterra
+TS Galaxy FC,África do Sul
 TSC Backa Topola,Sérvia
 TSG Backnang,Alemanha
 TSG Hoffenheim,Alemanha
@@ -2211,6 +2244,7 @@ US Lesquin,França
 US Marignane,França
 US Monastirienne,Tunísia
 US Quevilly-Rouen,França
+US Roye,França
 USFA,Burkina Faso
 USFAS Bamako,Mali
 USL Dunkerque,França
@@ -2320,6 +2354,7 @@ Wurzburger Kickers,Alemanha
 WWS Rangers,Zimbábue
 Wycombe Wanderers,Inglaterra
 Xanthi,Grécia
+Xerxes DZB,Holanda
 XV de Jaú,Brasil
 XV de Piracicaba,Brasil
 Yate Town,Inglaterra
